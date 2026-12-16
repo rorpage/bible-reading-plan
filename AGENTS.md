@@ -46,10 +46,12 @@ These rules apply to everything you write: replies, code, comments, commit messa
 
 ## Style rules
 
-- The theme copies https://newcityindy.org/ (a Squarespace site). The colors are CSS variables at the top of `index.html`: off-white `#fcfcfc` background, black text, gold-tan accent `#ebdcb9`, light accent `#f8f3e7`, and dark gray `#555`.
+- The theme copies https://newcityindy.org/ (a Squarespace site). The colors are CSS variables at the top of `index.html`: off-white `#fcfcfc` background, dark slate `#2c393e` text (the `--black` variable), gold-tan accent `#ebdcb9`, light accent `#f8f3e7`, and dark gray `#555`.
 - The church site uses the Typekit fonts "calluna" (body) and "calluna-sans" (headings), which only load on the church's own domain. This site uses Alegreya and Alegreya Sans from Google Fonts as the closest free match, and Poppins for small meta text.
-- Buttons are black with white, uppercase, bold text and `letter-spacing: .3em`, like the church site.
-- The header is black with the church's yellow horizontal logo, which loads from the church's Squarespace CDN.
+- Buttons are dark slate with white, uppercase, bold text and `letter-spacing: .3em`, like the church site.
+- The header is dark slate with the church's yellow horizontal logo, which loads from the church's Squarespace CDN.
+- The top section is white, with the "road to new creation" image (from the church's Squarespace CDN) to the left of the title. The today box under it uses the light accent background.
+- The footer has the gold-tan accent background with `#646464` text.
 - Saturday rows use the light accent background.
 - Do not put a year in titles or page text. Only the dates in `plan.json` name a year.
 - Keep it simple: no frameworks, no build tools, and no new files unless needed.

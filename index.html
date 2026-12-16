@@ -11,7 +11,7 @@
 <style>
   :root {
     --white: #fcfcfc;
-    --black: #000;
+    --black: #2c393e;
     --accent: #ebdcb9;
     --light-accent: #f8f3e7;
     --dark-accent: #555;
@@ -36,14 +36,16 @@
   header nav a { color: var(--white); text-decoration: none; font-family: var(--heading); margin-left: 1.5rem; letter-spacing: .04em; }
   header nav a:hover { color: var(--accent); }
 
-  .hero { background: var(--accent); text-align: center; padding: 5rem 0; }
-  .hero p { max-width: 640px; margin: 0 auto 1.5rem; }
+  .hero { background: #fff; padding: 5rem 0; }
+  .hero-intro { display: flex; align-items: center; gap: 2.5rem; max-width: 900px; margin: 0 auto; }
+  .hero-intro img { width: 40%; max-width: 360px; height: auto; }
+  .hero p { max-width: 640px; margin: 0 0 1.5rem; }
   .btn { display: inline-block; background: var(--black); color: var(--white); text-decoration: none; border: 0; cursor: pointer;
          font: 700 .85rem var(--heading); text-transform: uppercase; letter-spacing: .3em; padding: 1.1em 2em; }
   .btn:hover { opacity: .85; }
   .btn.outline { background: transparent; color: var(--black); outline: 2px solid var(--black); }
 
-  .today { background: var(--white); max-width: 720px; margin: 2rem auto 0; padding: 2rem; text-align: left; }
+  .today { background: var(--light-accent); max-width: 720px; margin: 2rem auto 0; padding: 2rem; text-align: left; }
   .today .passage { font-family: var(--heading); font-size: 1.6rem; font-weight: 700; }
   .today .kids { font-style: italic; }
   .today hr { border: 0; border-top: 2px solid var(--accent); margin: 1.5rem 0; }
@@ -66,11 +68,13 @@
   ol.epochs { padding-left: 1.2rem; }
   ol.epochs li { margin-bottom: .75rem; }
 
-  footer { background: var(--black); color: var(--white); padding: 2.5rem 0; }
-  footer a { color: var(--accent); }
+  footer { background: var(--accent); color: #646464; padding: 2.5rem 0; }
+  footer a { color: inherit; }
 
   @media (max-width: 700px) {
     header nav { display: none; }
+    .hero-intro { flex-direction: column; text-align: center; }
+    .hero-intro img { width: 70%; }
     thead { display: none; }
     tr, td { display: block; }
     td { border: 0; padding: .25rem .75rem; }
@@ -94,8 +98,13 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <h1>Family Bible Reading Plan</h1>
-      <p>A Redemptive Journey through the Big Story of Scripture. Read along with the daily New City Big Story podcast.</p>
+      <div class="hero-intro">
+        <img src="https://images.squarespace-cdn.com/content/v1/5c54c1e2ca525b37844177f0/4caec471-2785-4e8a-a9e9-c4cf363c9b7c/road+to+new+creation.png" alt="The road to new creation">
+        <div>
+          <h1>Family Bible Reading Plan</h1>
+          <p>A Redemptive Journey through the Big Story of Scripture. Read along with the daily New City Big Story podcast.</p>
+        </div>
+      </div>
       <div id="today" class="today" aria-live="polite">Loading today's reading...</div>
     </div>
   </section>
@@ -146,8 +155,7 @@
 
 <footer>
   <div class="wrap">
-    <p>New City Church &middot; 345 N Kitley Avenue, Indianapolis, IN 46219 &middot; <a href="https://newcityindy.org/">newcityindy.org</a></p>
-    <p class="meta" style="color:#bbb">Data: <a href="/api/plan">/api/plan</a> &middot; <a href="/api/plan?week=1">?week=1</a> &middot; <a href="/api/plan?date=2027-01-04">?date=2027-01-04</a></p>
+    <p class="meta">Data: <a href="/api/plan">/api/plan</a> &middot; <a href="/api/plan?week=1">?week=1</a> &middot; <a href="/api/plan?date=2027-01-04">?date=2027-01-04</a></p>
   </div>
 </footer>
 
