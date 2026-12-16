@@ -38,10 +38,11 @@
 
   .hero { background: #fff; padding: 3rem 0 4rem; }
   .hero-intro { display: flex; align-items: center; justify-content: center; gap: 1.25rem; }
-  .hero-intro h1 { margin: 0; }
-  /* Same height as one line of the h1 (font-size times line-height 1.3). */
-  .hero-intro img { height: calc(1.3 * clamp(2rem, 5vw, 3.2rem)); width: auto; }
-  .hero > .wrap > p { text-align: center; max-width: 640px; margin: 1rem auto 0; }
+  .hero-intro h1 { margin: 0 0 .5rem; }
+  .hero-intro p { max-width: 640px; margin: 0; }
+  /* A script below sets the image height to the height of the title and the description together. */
+  .hero-intro img { height: 8rem; width: auto; max-width: 35%; object-fit: contain; }
+  #hero-text { flex: 0 1 640px; }
   .btn { display: inline-block; background: var(--black); color: var(--white); text-decoration: none; border: 0; cursor: pointer;
          font: 700 .85rem var(--heading); text-transform: uppercase; letter-spacing: .3em; padding: 1.1em 2em; }
   .btn:hover { opacity: .85; }
@@ -75,7 +76,9 @@
 
   @media (max-width: 700px) {
     header nav { display: none; }
-    .hero-intro { gap: .75rem; }
+    .hero-intro { flex-direction: column; gap: 1rem; text-align: center; }
+    .hero-intro img { height: 6rem !important; max-width: 100%; }
+    #hero-text { flex: none; }
     .today { padding: 1.5rem; }
     thead { display: none; }
     tr, td { display: block; }
@@ -102,9 +105,11 @@
     <div class="wrap">
       <div class="hero-intro">
         <img src="https://images.squarespace-cdn.com/content/v1/5c54c1e2ca525b37844177f0/4caec471-2785-4e8a-a9e9-c4cf363c9b7c/road+to+new+creation.png" alt="The road to new creation">
-        <h1>Big Story Bible Reading Plan</h1>
+        <div id="hero-text">
+          <h1>Big Story Bible Reading Plan</h1>
+          <p>A Redemptive Journey through the Big Story of Scripture. Read along with the daily New City Big Story podcast.</p>
+        </div>
       </div>
-      <p>A Redemptive Journey through the Big Story of Scripture. Read along with the daily New City Big Story podcast.</p>
       <div id="today" class="today" aria-live="polite">Loading today's reading...</div>
     </div>
   </section>
@@ -161,6 +166,12 @@
 
 <script>
 const $ = (id) => document.getElementById(id);
+
+// Make the top image as tall as the title and the description together.
+// On narrow screens the CSS stacks them and uses a fixed image height instead.
+new ResizeObserver(([entry]) => {
+  document.querySelector('.hero-intro img').style.height = entry.borderBoxSize[0].blockSize + 'px';
+}).observe($('hero-text'));
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = (iso, opts) => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', opts || { month: 'short', day: 'numeric' });
 const card = (label, d, weekNumber) => `<p class="meta">${label} &middot; ${fmt(d.date, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })} &middot; Week ${weekNumber} &middot; Podcast ${esc(d.podcast)}</p>
