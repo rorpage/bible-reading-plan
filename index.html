@@ -36,10 +36,11 @@
   header nav a { color: var(--white); text-decoration: none; font-family: var(--heading); margin-left: 1.5rem; letter-spacing: .04em; }
   header nav a:hover { color: var(--accent); }
 
-  .hero { background: #fff; padding: 5rem 0; }
-  .hero-intro { display: flex; align-items: center; gap: 2.5rem; max-width: 900px; margin: 0 auto; }
-  .hero-intro img { width: 40%; max-width: 360px; height: auto; }
-  .hero p { max-width: 640px; margin: 0 0 1.5rem; }
+  .hero { background: #fff; padding: 2.5rem 0 4rem; }
+  .hero-intro { display: flex; align-items: center; gap: 1.25rem; max-width: 720px; margin: 0 auto; }
+  .hero-intro img { width: 120px; height: auto; flex-shrink: 0; }
+  .hero-intro h1 { font-size: 1.5rem; margin-bottom: .25em; }
+  .hero-intro p { font-size: 1rem; margin: 0; color: var(--dark-accent); }
   .btn { display: inline-block; background: var(--black); color: var(--white); text-decoration: none; border: 0; cursor: pointer;
          font: 700 .85rem var(--heading); text-transform: uppercase; letter-spacing: .3em; padding: 1.1em 2em; }
   .btn:hover { opacity: .85; }
@@ -74,7 +75,7 @@
   @media (max-width: 700px) {
     header nav { display: none; }
     .hero-intro { flex-direction: column; text-align: center; }
-    .hero-intro img { width: 70%; }
+    .hero-intro img { width: 100px; }
     thead { display: none; }
     tr, td { display: block; }
     td { border: 0; padding: .25rem .75rem; }
