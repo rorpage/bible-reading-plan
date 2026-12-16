@@ -14,7 +14,8 @@ These rules apply to everything you write: replies, code, comments, commit messa
 
 - `data/plan.json`: all plan content. This file is the only source of truth. Edit it directly to fix or change readings. There is no generator script.
 - `api/plan.js`: a Vercel serverless function (CommonJS) that serves `data/plan.json`.
-- `api/today.js`: a Vercel serverless function (CommonJS) that returns today's reading, using the date in `America/New_York`.
+- `api/today.js`: a Vercel serverless function (CommonJS) that returns today's reading, using the date in Indianapolis (`America/Indiana/Indianapolis`).
+- `api/_display.js`: shared code for both functions that builds the response for one date and the `display` object. Vercel does not serve files in `api/` whose names start with `_`.
 - `index.html`: the whole front end (HTML, CSS, and vanilla JavaScript). No build step, no frameworks, and no dependencies. It gets its content from `/api/plan` and today's reading from `/api/today`.
 - `README.md`: overview, API reference, and setup for people who visit the repository. Update it when the API or features change.
 - `.vercelignore`: keeps the source PDF out of deployments.
@@ -32,11 +33,11 @@ These rules apply to everything you write: replies, code, comments, commit messa
 
 ## How it works
 
-- `GET /api/plan` returns the whole plan. `?week=N` returns one week. `?date=YYYY-MM-DD` returns `{ week, reading }`, where `week` has no `days` array. A missing week or date returns 404 with `{ error }`. Responses are cached at the Vercel edge for one day.
-- `GET /api/today` finds today's date in `America/New_York` (EST/EDT) with `toLocaleDateString` and returns `{ date, restDay: false, week, reading }`. On Sundays it returns `{ date, restDay: true, message }`. Outside the plan it returns 404 with `{ date, error }`. The cache is 5 minutes so the answer changes soon after midnight Eastern. Do not cache it longer.
-- The page loads `/api/plan` and `/api/today` at the same time. It uses `todayResponse.date` (Eastern Time) as "today" everywhere: the today box, the highlighted table row, and the week picker. It never uses the visitor's own clock.
+- Every API response has status 200 and a `display` object with three non-empty strings: `title`, `subtitle`, and `text`. This is for clients that cannot run logic, such as MagicMirror. There is no `error` field and no 404. `api/_display.js` builds `display` and is shared by both functions. Keep `display` always present when you change the API.
+- `GET /api/plan` returns the whole plan. `?week=N` returns one week. `?date=YYYY-MM-DD` returns the same shape as `/api/today` for that date. A missing week or a bad date returns only `display`, which explains the problem. Responses are cached at the Vercel edge for one day.
+- `GET /api/today` finds today's date in Indianapolis (`America/Indiana/Indianapolis`, EST/EDT) with `toLocaleDateString` and returns `{ date, restDay: false, week, reading, display }`, where `week` has no `days` array. On Sundays during the plan it returns `{ date, restDay: true, message, display }`, and `display` names Monday's reading. Before or after the plan it returns `{ date, restDay: false, display }`. The cache is 5 minutes so the answer changes soon after midnight in Indianapolis. Do not cache it longer.
+- The page loads `/api/plan` and `/api/today` at the same time. It uses `todayResponse.date` (Indianapolis time) as "today" everywhere: the today box, the highlighted table row, and the week picker. It never uses the visitor's own clock.
 - The today box: on a reading day it shows `todayResponse.reading`. On Sunday it shows `todayResponse.message` and then the next reading (Monday). Before the plan starts it shows the start date and the first reading. After the plan ends it shows a closing message.
-- `/api/today` sends a JSON body with its 404 too, so the page reads the body without checking the status.
 - The week picker opens on today's week, or on the week of the next reading when there is no reading today.
 
 ## Running

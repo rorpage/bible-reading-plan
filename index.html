@@ -181,7 +181,7 @@ const card = (label, d, weekNumber) => `<p class="meta">${label} &middot; ${fmt(
 
 // /api/today answers with JSON on 404 too (dates outside the plan), so read the body either way.
 Promise.all([fetch('/api/plan').then((r) => r.json()), fetch('/api/today').then((r) => r.json())]).then(([plan, todayResponse]) => {
-  // "Today" is the Eastern Time date from /api/today, so the page and the API always agree.
+  // "Today" is the Indianapolis date from /api/today, so the page and the API always agree.
   const today = todayResponse.date;
   const all = plan.weeks.flatMap((w) => w.days.map((d) => ({ ...d, w })));
   const next = all.find((d) => d.date > today);

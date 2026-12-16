@@ -21,6 +21,20 @@ Then open http://localhost:3000. Opening `index.html` as a file does not work, b
 
 All endpoints use `GET`, need no authentication, and return JSON.
 
+### The `display` object
+
+Every response has status 200 and a `display` object with three strings: `title`, `subtitle`, and `text`. They are always present and never empty, including on Sundays, for dates outside the plan, and for bad input. Use them when the client cannot run any logic on the response, such as a MagicMirror module that shows values from a JSON path.
+
+```json
+"display": {
+  "title": "Deuteronomy 6:1-15",
+  "subtitle": "Wednesday, March 17 - Week 11: Deuteronomy & The Great Shema",
+  "text": "The Shema: Love the Lord with All Your Heart. Hear, O Israel: Love the Lord your God with all your heart!"
+}
+```
+
+On Sunday, `title` is "Sunday: Rest Day" and `subtitle` and `text` name Monday's reading. Before the plan starts, they show the start date and the first reading. After the plan ends, they show a closing message.
+
 ### Whole plan
 
 ```sh
@@ -70,7 +84,7 @@ curl "http://localhost:3000/api/plan?week=1"
   - `kidsLine` (string): the kids line and big idea
   - `podcast` (string): the Big Story episode id, in the form `week:day`
 
-A week outside 1 to 52 returns 404.
+The response also has a `display` object. A week outside 1 to 52 returns only a `display` object that says so.
 
 ### One day
 
@@ -80,6 +94,8 @@ curl "http://localhost:3000/api/plan?date=2027-03-17"
 
 ```json
 {
+  "date": "2027-03-17",
+  "restDay": false,
   "week": {
     "week": 11,
     "title": "Deuteronomy & The Great Shema",
@@ -96,11 +112,12 @@ curl "http://localhost:3000/api/plan?date=2027-03-17"
     "redemptiveFocus": "The Shema: Love the Lord with All Your Heart",
     "kidsLine": "Hear, O Israel: Love the Lord your God with all your heart!",
     "podcast": "11:03"
-  }
+  },
+  "display": { "title": "Deuteronomy 6:1-15", "...": "..." }
 }
 ```
 
-Sundays and dates outside the plan return 404 with an `error` message.
+This is the same shape as `/api/today` below. On a Sunday or a date outside the plan, `week` and `reading` are left out, and `display` says what to show.
 
 ### Today's reading
 
@@ -108,7 +125,7 @@ Sundays and dates outside the plan return 404 with an `error` message.
 curl "http://localhost:3000/api/today"
 ```
 
-"Today" is the current date in Eastern Time (EST/EDT, `America/New_York`), no matter where the caller is.
+"Today" is the current date in Indianapolis (Eastern Time, EST/EDT, `America/Indiana/Indianapolis`), no matter where the caller is.
 
 On Monday through Saturday:
 
@@ -125,7 +142,8 @@ On Monday through Saturday:
     "redemptiveFocus": "The Shema: Love the Lord with All Your Heart",
     "kidsLine": "Hear, O Israel: Love the Lord your God with all your heart!",
     "podcast": "11:03"
-  }
+  },
+  "display": { "title": "Deuteronomy 6:1-15", "...": "..." }
 }
 ```
 
@@ -135,21 +153,30 @@ On Sunday:
 {
   "date": "2027-01-10",
   "restDay": true,
-  "message": "It's Sunday! No reading today. Rest and worship with your church family."
+  "message": "It's Sunday! No reading today. Rest and worship with your church family.",
+  "display": {
+    "title": "Sunday: Rest Day",
+    "subtitle": "Next reading: Monday, January 11 - Week 2: Noah, the Flood, & the Preservation Covenant",
+    "text": "It's Sunday! No reading today. Rest and worship with your church family. Next reading: Genesis 6:9-22."
+  }
 }
 ```
 
-- `date` (string): today's date in Eastern Time
-- `restDay` (boolean): `true` on Sundays, when there is no reading
-- `week` and `reading`: the same shapes as the `?date=` response above. They are left out on Sundays.
+- `date` (string): today's date in Indianapolis
+- `restDay` (boolean): `true` on Sundays during the plan, when there is no reading
+- `week` and `reading`: the same shapes as the `?date=` response above. They are left out when there is no reading.
+- `display` (object): see [The `display` object](#the-display-object)
 
-A date before the plan starts or after it ends returns 404 with an `error` message. Responses are cached for 5 minutes.
+Before the plan starts or after it ends, the response has only `date`, `restDay: false`, and `display`. Responses are cached for 5 minutes.
+
+For MagicMirror, point a module that reads JSON values at `/api/today` and show `display.title`, `display.subtitle`, and `display.text`.
 
 ## How it is built
 
 - `data/plan.json`: all plan content, transcribed from the printed booklet. Edit this file to change a reading or to move the plan to another year.
 - `api/plan.js`: a Vercel serverless function that serves the plan data.
-- `api/today.js`: a Vercel serverless function that returns today's reading in Eastern Time.
+- `api/today.js`: a Vercel serverless function that returns today's reading for the date in Indianapolis.
+- `api/_display.js`: shared code that builds the `display` object and the response for one date. Vercel does not serve files in `api/` whose names start with `_`.
 - `index.html`: the page, in vanilla HTML, CSS, and JavaScript. Its look follows [newcityindy.org](https://newcityindy.org/).
 
 Plan content by New City Church, Indianapolis.
