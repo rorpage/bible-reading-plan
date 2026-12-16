@@ -50,7 +50,7 @@ These rules apply to everything you write: replies, code, comments, commit messa
 - The church site uses the Typekit fonts "calluna" (body) and "calluna-sans" (headings), which only load on the church's own domain. This site uses Alegreya and Alegreya Sans from Google Fonts as the closest free match, and Poppins for small meta text.
 - Buttons are dark slate with white, uppercase, bold text and `letter-spacing: .3em`, like the church site.
 - The header is dark slate with the church's yellow horizontal logo, which loads from the church's Squarespace CDN.
-- The top section is white and has two columns: the "road to new creation" image (from the church's Squarespace CDN), the title, and the description on the left, and the today box on the right. The today box uses the light accent background. On narrow screens the columns stack.
+- The top section is white. The title is "Big Story Bible Reading Plan", with the "road to new creation" image (from the church's Squarespace CDN) to its left at the same height as one line of the title. The description is under the title. The today box comes next: it is the full width of the page content, uses the light accent background, and has larger text, because it is the main focus of the page.
 - The footer has the gold-tan accent background with `#646464` text.
 - Saturday rows use the light accent background.
 - Do not put a year in titles or page text. Only the dates in `plan.json` name a year.
