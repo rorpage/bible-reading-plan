@@ -36,17 +36,16 @@
   header nav a { color: var(--white); text-decoration: none; font-family: var(--heading); margin-left: 1.5rem; letter-spacing: .04em; }
   header nav a:hover { color: var(--accent); }
 
-  .hero { background: #fff; padding: 2.5rem 0 4rem; }
-  .hero-intro { display: flex; align-items: center; gap: 1.25rem; max-width: 720px; margin: 0 auto; }
-  .hero-intro img { width: 120px; height: auto; flex-shrink: 0; }
-  .hero-intro h1 { font-size: 1.5rem; margin-bottom: .25em; }
-  .hero-intro p { font-size: 1rem; margin: 0; color: var(--dark-accent); }
+  .hero { background: #fff; padding: 4rem 0; }
+  .hero .wrap { display: grid; grid-template-columns: 2fr 3fr; gap: 3rem; align-items: center; }
+  .hero-intro img { width: 100%; max-width: 360px; height: auto; display: block; margin-bottom: 1.5rem; }
+  .hero-intro p { margin: 0; }
   .btn { display: inline-block; background: var(--black); color: var(--white); text-decoration: none; border: 0; cursor: pointer;
          font: 700 .85rem var(--heading); text-transform: uppercase; letter-spacing: .3em; padding: 1.1em 2em; }
   .btn:hover { opacity: .85; }
   .btn.outline { background: transparent; color: var(--black); outline: 2px solid var(--black); }
 
-  .today { background: var(--light-accent); max-width: 720px; margin: 2rem auto 0; padding: 2rem; text-align: left; }
+  .today { background: var(--light-accent); padding: 2rem; }
   .today .passage { font-family: var(--heading); font-size: 1.6rem; font-weight: 700; }
   .today .kids { font-style: italic; }
   .today hr { border: 0; border-top: 2px solid var(--accent); margin: 1.5rem 0; }
@@ -74,8 +73,9 @@
 
   @media (max-width: 700px) {
     header nav { display: none; }
-    .hero-intro { flex-direction: column; text-align: center; }
-    .hero-intro img { width: 100px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 2rem; }
+    .hero-intro { text-align: center; }
+    .hero-intro img { width: 70%; margin: 0 auto 1.5rem; }
     thead { display: none; }
     tr, td { display: block; }
     td { border: 0; padding: .25rem .75rem; }
@@ -101,10 +101,8 @@
     <div class="wrap">
       <div class="hero-intro">
         <img src="https://images.squarespace-cdn.com/content/v1/5c54c1e2ca525b37844177f0/4caec471-2785-4e8a-a9e9-c4cf363c9b7c/road+to+new+creation.png" alt="The road to new creation">
-        <div>
-          <h1>Family Bible Reading Plan</h1>
-          <p>A Redemptive Journey through the Big Story of Scripture. Read along with the daily New City Big Story podcast.</p>
-        </div>
+        <h1>Family Bible Reading Plan</h1>
+        <p>A Redemptive Journey through the Big Story of Scripture. Read along with the daily New City Big Story podcast.</p>
       </div>
       <div id="today" class="today" aria-live="polite">Loading today's reading...</div>
     </div>
