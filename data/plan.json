@@ -1,0 +1,3501 @@
+{
+  "title": "New City Family Bible Reading Plan",
+  "subtitle": "A Redemptive Journey through the Big Story of Scripture",
+  "podcastUrl": "https://www.newcityindy.org/bigstory",
+  "theologicalVision": "At New City Church, we believe that the Bible is not a disconnected collection of moral stories, but a single, glorious narrative of God's sovereign covenant grace centered on Jesus Christ. Reformed covenant theology provides the divine architecture by which redemptive history unfolds from creation to new creation. This 52-week family reading plan guides parents and children through Scripture in chronological order, showing how every story, law, prophet, and psalm points forward to or flows out of our Savior, King Jesus.",
+  "covenantEpochs": [
+    {
+      "number": 1,
+      "name": "Covenant of Creation (Commencement)",
+      "summary": "God creates Adam as His priest-king image-bearer in Eden. When Adam fails, God promises a seed to crush the serpent (Genesis 1-3)."
+    },
+    {
+      "number": 2,
+      "name": "Covenant of Preservation",
+      "summary": "Through Noah, God establishes cosmic stability so redemptive history can move toward salvation (Genesis 6-9)."
+    },
+    {
+      "number": 3,
+      "name": "Covenant of Promise",
+      "summary": "God calls Abraham, pledging an everlasting seed, land, and global blessing rooted in sovereign grace (Genesis 12-50)."
+    },
+    {
+      "number": 4,
+      "name": "Covenant of Law & Redemption",
+      "summary": "Through Moses, God redeems Israel out of bondage, gives His holy law at Sinai, and establishes tabernacle atonement (Exodus-Deuteronomy)."
+    },
+    {
+      "number": 5,
+      "name": "Covenant of Kingdom & Prophetic Hope",
+      "summary": "God promises David an everlasting throne (2 Samuel 7). Amid national decline and exile, prophets foretell a New Covenant and Messiah (1-2 Kings, Prophets)."
+    },
+    {
+      "number": 6,
+      "name": "Covenant of Consummation & Fulfillment",
+      "summary": "Jesus Christ, the true Adam, Abraham's seed, Israel, and Davidic King, fulfills the law, dies for sin, rises victorious, and pours out the Spirit (Matthew-Revelation)."
+    }
+  ],
+  "sources": "None of this is original with us! It synthesizes O. Palmer Robertson's Christ of the Covenants; Geerhardus Vos's Biblical Theology; Ligon Duncan's Covenant Theology; Graeme Goldsworthy's According to Plan; Michael Horton's Pilgrim Theology; and G.K. Beale's A New Testament Biblical Theology.",
+  "howToUse": {
+    "summary": "Designed specifically for families with children of all ages, each daily reading is restricted to one short focal passage or story (10-25 verses) so that young children can engage without fatigue during dinner or family worship.",
+    "points": [
+      {
+        "title": "6 Days Per Week (Monday-Saturday)",
+        "text": "Leaves Sunday open for corporate worship at New City Church and provides natural flex time if a family misses a day."
+      },
+      {
+        "title": "Saturday Psalm Tradition",
+        "text": "Every Saturday features a Psalm to pause the narrative, train young hearts in covenant worship, and prepare minds for the Lord's Day."
+      },
+      {
+        "title": "Daily 5-10 Minute Podcast Companion",
+        "text": "New City Church releases a daily Big Story podcast episode summarizing the context, main features, and application pathways."
+      }
+    ],
+    "tableQuestions": [
+      {
+        "step": "LOOK",
+        "label": "Observation",
+        "question": "What did God do or say in today's reading?"
+      },
+      {
+        "step": "LEARN",
+        "label": "Redemptive Focus",
+        "question": "How does this passage show our need for Jesus or point forward to Him?"
+      },
+      {
+        "step": "LIVE",
+        "label": "Faith & Obedience",
+        "question": "How can our family trust or obey God today based on His promise?"
+      }
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-30",
+      "theme": "Creation, Fall, Flood, & Patriarchs",
+      "books": "Genesis 1-50, Psalms 8, 19, 104, 105"
+    },
+    {
+      "month": 2,
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-27",
+      "theme": "Exodus, Passover, Sinai Law, & Tabernacle",
+      "books": "Exodus 1-40, Leviticus 1-16, Psalms 51, 114, 136"
+    },
+    {
+      "month": 3,
+      "startDate": "2027-03-01",
+      "endDate": "2027-04-03",
+      "theme": "Wilderness Journey & Covenant Renewal",
+      "books": "Numbers, Deuteronomy, Psalms 66, 90, 91, 119"
+    },
+    {
+      "month": 4,
+      "startDate": "2027-04-05",
+      "endDate": "2027-05-01",
+      "theme": "Conquest, Judges, & Rise of Davidic Royalty",
+      "books": "Joshua, Judges, Ruth, 1 Sam 1-17, Psalms 44, 106, 113"
+    },
+    {
+      "month": 5,
+      "startDate": "2027-05-03",
+      "endDate": "2027-05-29",
+      "theme": "Solomon's Temple, Division, & Prophets",
+      "books": "2 Sam 5-7, 1-2 Kings, Amos, Hosea, Psalms 72, 89, 115"
+    },
+    {
+      "month": 6,
+      "startDate": "2027-05-31",
+      "endDate": "2027-06-26",
+      "theme": "Isaiah's Prophecies, Decline, & Exile",
+      "books": "2 Kings 18-25, Isaiah 1-55, Jeremiah 1-17, Psalms 46, 103"
+    },
+    {
+      "month": 7,
+      "startDate": "2027-06-28",
+      "endDate": "2027-07-24",
+      "theme": "Exilic Visions, Return, & Temple Rebuilding",
+      "books": "Ezekiel, Daniel, Ezra, Nehemiah, Psalms 93, 126, 137"
+    },
+    {
+      "month": 8,
+      "startDate": "2027-07-26",
+      "endDate": "2027-08-28",
+      "theme": "Wisdom, Post-Exilic Hope, & Waiting for Messiah",
+      "books": "Job, Proverbs, Malachi, Zechariah, Psalms 1, 110, 145"
+    },
+    {
+      "month": 9,
+      "startDate": "2027-08-30",
+      "endDate": "2027-10-02",
+      "theme": "The Promised King Arrives: Birth & Ministry",
+      "books": "Matthew 1-25, Mark 10, Psalms 2, 23, 107, 118"
+    },
+    {
+      "month": 10,
+      "startDate": "2027-10-04",
+      "endDate": "2027-10-30",
+      "theme": "The Passover Lamb: Cross & Risen King",
+      "books": "Luke 22-24, John 13-21, Matt 26-28, Psalms 16, 22, 116"
+    },
+    {
+      "month": 11,
+      "startDate": "2027-11-01",
+      "endDate": "2027-12-04",
+      "theme": "Pentecost, Church Growth, & Justification",
+      "books": "Acts 1-15, Romans 1-12, Galatians 1-5, Psalms 32, 67, 117"
+    },
+    {
+      "month": 12,
+      "startDate": "2027-12-06",
+      "endDate": "2028-01-01",
+      "theme": "Latter Days, Heavenly Zion, & New Creation",
+      "books": "Ephesians, Hebrews, 1 Peter, 1 John, Rev, Psalms 84, 96, 98"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Creation, Eden, & the Fall",
+      "books": "Genesis & Psalms",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-09",
+      "podcasts": "01:01-06",
+      "days": [
+        {
+          "week": 1,
+          "date": "2027-01-04",
+          "day": "Mon",
+          "passage": "Genesis 1:1-27, 31",
+          "redemptiveFocus": "God Creates a Good World & Man in His Image",
+          "kidsLine": "God made everything good, and He made us to know Him!",
+          "podcast": "01:01"
+        },
+        {
+          "week": 1,
+          "date": "2027-01-05",
+          "day": "Tue",
+          "passage": "Genesis 2:7-17, 21-25",
+          "redemptiveFocus": "Eden Temple & the Covenant of Works",
+          "kidsLine": "Adam was God's first son in God's beautiful garden.",
+          "podcast": "01:02"
+        },
+        {
+          "week": 1,
+          "date": "2027-01-06",
+          "day": "Wed",
+          "passage": "Genesis 3:1-19",
+          "redemptiveFocus": "The Fall & the Promised Serpent-Crusher",
+          "kidsLine": "Jesus is the Promised Savior who defeats the snake!",
+          "podcast": "01:03"
+        },
+        {
+          "week": 1,
+          "date": "2027-01-07",
+          "day": "Thu",
+          "passage": "Genesis 4:1-16",
+          "redemptiveFocus": "Cain, Abel, & the Two Lineages of Humanity",
+          "kidsLine": "God looks at our hearts and desires true faith and worship.",
+          "podcast": "01:04"
+        },
+        {
+          "week": 1,
+          "date": "2027-01-08",
+          "day": "Fri",
+          "passage": "Genesis 5:21-24; 6:1-8",
+          "redemptiveFocus": "Enoch Walks with God in a Fallen World",
+          "kidsLine": "Even when the world turns away, God protects His people.",
+          "podcast": "01:05"
+        },
+        {
+          "week": 1,
+          "date": "2027-01-09",
+          "day": "Sat",
+          "passage": "Psalm 104:1-13, 24, 31-35",
+          "redemptiveFocus": "Saturday Praise: Celebrating God the Creator",
+          "kidsLine": "We get ready for Sunday by singing to our Creator God!",
+          "podcast": "01:06"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Noah, the Flood, & the Preservation Covenant",
+      "books": "Genesis & Psalms",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-16",
+      "podcasts": "02:01-06",
+      "days": [
+        {
+          "week": 2,
+          "date": "2027-01-11",
+          "day": "Mon",
+          "passage": "Genesis 6:9-22",
+          "redemptiveFocus": "Noah Called & the Ark of Deliverance",
+          "kidsLine": "God saves Noah's family, and Jesus is our true Ark of safety!",
+          "podcast": "02:01"
+        },
+        {
+          "week": 2,
+          "date": "2027-01-12",
+          "day": "Tue",
+          "passage": "Genesis 7:11-24; 8:1-3",
+          "redemptiveFocus": "The Flood Waters & God Remembering Noah",
+          "kidsLine": "God never forgets His promises to protect His children.",
+          "podcast": "02:02"
+        },
+        {
+          "week": 2,
+          "date": "2027-01-13",
+          "day": "Wed",
+          "passage": "Genesis 8:13-22",
+          "redemptiveFocus": "Coming Out of the Ark & First Sacrifice",
+          "kidsLine": "God loves thankful worship and promises to care for the earth.",
+          "podcast": "02:03"
+        },
+        {
+          "week": 2,
+          "date": "2027-01-14",
+          "day": "Thu",
+          "passage": "Genesis 9:1-17",
+          "redemptiveFocus": "The Rainbow Covenant of Cosmic Preservation",
+          "kidsLine": "The rainbow reminds us that God always keeps His word!",
+          "podcast": "02:04"
+        },
+        {
+          "week": 2,
+          "date": "2027-01-15",
+          "day": "Fri",
+          "passage": "Genesis 11:1-9",
+          "redemptiveFocus": "The Tower of Babel & God Scattering Pride",
+          "kidsLine": "Only God's kingdom lasts forever, not human pride.",
+          "podcast": "02:05"
+        },
+        {
+          "week": 2,
+          "date": "2027-01-16",
+          "day": "Sat",
+          "passage": "Psalm 8:1-9",
+          "redemptiveFocus": "Saturday Praise: How Majestic Is Your Name!",
+          "kidsLine": "God made us to rule His world and praise His holy name!",
+          "podcast": "02:06"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "The Call of Abraham & Covenant of Promise",
+      "books": "Genesis & Psalms",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-23",
+      "podcasts": "03:01-06",
+      "days": [
+        {
+          "week": 3,
+          "date": "2027-01-18",
+          "day": "Mon",
+          "passage": "Genesis 12:1-9",
+          "redemptiveFocus": "The Call of Abram: Seed, Land, & Blessing",
+          "kidsLine": "God calls Abraham to trust Him and promises to bless all families!",
+          "podcast": "03:01"
+        },
+        {
+          "week": 3,
+          "date": "2027-01-19",
+          "day": "Tue",
+          "passage": "Genesis 13:5-18",
+          "redemptiveFocus": "Abram & Lot: Trusting God's Provision",
+          "kidsLine": "God promises Abraham a wonderful home and everlasting inheritance.",
+          "podcast": "03:02"
+        },
+        {
+          "week": 3,
+          "date": "2027-01-20",
+          "day": "Wed",
+          "passage": "Genesis 15:1-18",
+          "redemptiveFocus": "God Cuts a Covenant of Sovereign Grace",
+          "kidsLine": "God promises to fulfill His covenant through His own grace!",
+          "podcast": "03:03"
+        },
+        {
+          "week": 3,
+          "date": "2027-01-21",
+          "day": "Thu",
+          "passage": "Genesis 17:1-14",
+          "redemptiveFocus": "Covenant Circumcision & Name Change",
+          "kidsLine": "God gives His people a sign that they belong to Him forever.",
+          "podcast": "03:04"
+        },
+        {
+          "week": 3,
+          "date": "2027-01-22",
+          "day": "Fri",
+          "passage": "Genesis 18:1-15",
+          "redemptiveFocus": "The Promised Son Foretold to Sarah",
+          "kidsLine": "Nothing is too hard for the Lord, our faithful God!",
+          "podcast": "03:05"
+        },
+        {
+          "week": 3,
+          "date": "2027-01-23",
+          "day": "Sat",
+          "passage": "Psalm 105:1-11",
+          "redemptiveFocus": "Saturday Praise: Remembering God's Covenant",
+          "kidsLine": "God remembers His covenant forever to Abraham and his children!",
+          "podcast": "03:06"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Isaac, Jacob, & the Line of Promise",
+      "books": "Genesis & Psalms",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-30",
+      "podcasts": "04:01-06",
+      "days": [
+        {
+          "week": 4,
+          "date": "2027-01-25",
+          "day": "Mon",
+          "passage": "Genesis 21:1-7; 22:1-14",
+          "redemptiveFocus": "The Testing of Abraham & Jehovah-Jireh",
+          "kidsLine": "God provides a substitute ram, pointing to Jesus on the cross!",
+          "podcast": "04:01"
+        },
+        {
+          "week": 4,
+          "date": "2027-01-26",
+          "day": "Tue",
+          "passage": "Genesis 25:21-34",
+          "redemptiveFocus": "Jacob & Esau: Sovereign Election & Birthright",
+          "kidsLine": "God chooses us by His grace before we are even born.",
+          "podcast": "04:02"
+        },
+        {
+          "week": 4,
+          "date": "2027-01-27",
+          "day": "Wed",
+          "passage": "Genesis 28:10-22",
+          "redemptiveFocus": "Jacob's Ladder: Bethel & Covenant Confirmed",
+          "kidsLine": "Jesus is the true ladder connecting heaven and earth!",
+          "podcast": "04:03"
+        },
+        {
+          "week": 4,
+          "date": "2027-01-28",
+          "day": "Thu",
+          "passage": "Genesis 32:22-32",
+          "redemptiveFocus": "Jacob Wrestling at Peniel & Renamed Israel",
+          "kidsLine": "God changes Jacob's heart and gives him a new name.",
+          "podcast": "04:04"
+        },
+        {
+          "week": 4,
+          "date": "2027-01-29",
+          "day": "Fri",
+          "passage": "Genesis 37:1-11, 23-28",
+          "redemptiveFocus": "Joseph Sold into Egypt by His Brothers",
+          "kidsLine": "God turns bad things into good to save His covenant people.",
+          "podcast": "04:05"
+        },
+        {
+          "week": 4,
+          "date": "2027-01-30",
+          "day": "Sat",
+          "passage": "Psalm 47:1-9",
+          "redemptiveFocus": "Saturday Praise: God Is King Over All Nations",
+          "kidsLine": "Clap your hands and sing praise to God, our King!",
+          "podcast": "04:06"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Joseph's Exaltation & Israel in Egypt",
+      "books": "Genesis, Exodus, & Psalms",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-06",
+      "podcasts": "05:01-06",
+      "days": [
+        {
+          "week": 5,
+          "date": "2027-02-01",
+          "day": "Mon",
+          "passage": "Genesis 45:1-15",
+          "redemptiveFocus": "Joseph Reveals Himself & Forgives Brothers",
+          "kidsLine": "Joseph forgives his brothers, just as Jesus forgives us!",
+          "podcast": "05:01"
+        },
+        {
+          "week": 5,
+          "date": "2027-02-02",
+          "day": "Tue",
+          "passage": "Genesis 49:1-2, 8-12",
+          "redemptiveFocus": "Jacob's Deathbed Blessing: The Scepter of Judah",
+          "kidsLine": "The true King will come from the tribe of Judah!",
+          "podcast": "05:02"
+        },
+        {
+          "week": 5,
+          "date": "2027-02-03",
+          "day": "Wed",
+          "passage": "Genesis 50:15-26",
+          "redemptiveFocus": "God Intended It for Good & Death of Joseph",
+          "kidsLine": "God turns evil plans into good salvation for many people.",
+          "podcast": "05:03"
+        },
+        {
+          "week": 5,
+          "date": "2027-02-04",
+          "day": "Thu",
+          "passage": "Exodus 1:1-14, 22",
+          "redemptiveFocus": "Israel Multiplies in Egypt & Oppression Begins",
+          "kidsLine": "Even in hard times, God makes His church grow and thrive.",
+          "podcast": "05:04"
+        },
+        {
+          "week": 5,
+          "date": "2027-02-05",
+          "day": "Fri",
+          "passage": "Exodus 2:1-15",
+          "redemptiveFocus": "Birth & Preservation of Moses in the Bulrushes",
+          "kidsLine": "God protects baby Moses to grow up and lead His people.",
+          "podcast": "05:05"
+        },
+        {
+          "week": 5,
+          "date": "2027-02-06",
+          "day": "Sat",
+          "passage": "Psalm 114:1-8",
+          "redemptiveFocus": "Saturday Praise: When Israel Came Out of Egypt",
+          "kidsLine": "God showed His mighty power when He led His people home!",
+          "podcast": "05:06"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "The Exodus & Deliverance from Bondage",
+      "books": "Exodus & Psalms",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-13",
+      "podcasts": "06:01-06",
+      "days": [
+        {
+          "week": 6,
+          "date": "2027-02-08",
+          "day": "Mon",
+          "passage": "Exodus 3:1-15",
+          "redemptiveFocus": "The Burning Bush & God's Holy Name (I AM)",
+          "kidsLine": "God calls Moses from the burning bush and reveals His holy name.",
+          "podcast": "06:01"
+        },
+        {
+          "week": 6,
+          "date": "2027-02-09",
+          "day": "Tue",
+          "passage": "Exodus 6:1-8",
+          "redemptiveFocus": "I Will Redeem You with an Outstretched Arm",
+          "kidsLine": "God remembers His covenant promises and delivers His children.",
+          "podcast": "06:02"
+        },
+        {
+          "week": 6,
+          "date": "2027-02-10",
+          "day": "Wed",
+          "passage": "Exodus 12:1-14, 21-28",
+          "redemptiveFocus": "The Passover Lamb & Blood on the Doorposts",
+          "kidsLine": "Jesus is our Passover Lamb whose blood saves us from sin!",
+          "podcast": "06:03"
+        },
+        {
+          "week": 6,
+          "date": "2027-02-11",
+          "day": "Thu",
+          "passage": "Exodus 13:17-22; 14:10-14",
+          "redemptiveFocus": "Pillar of Cloud & Fire at the Red Sea",
+          "kidsLine": "God goes before us and fights for us when we are afraid.",
+          "podcast": "06:04"
+        },
+        {
+          "week": 6,
+          "date": "2027-02-12",
+          "day": "Fri",
+          "passage": "Exodus 14:15-31",
+          "redemptiveFocus": "Crossing the Red Sea & Pharaoh Defeated",
+          "kidsLine": "God parts the sea so His people can walk across on dry land!",
+          "podcast": "06:05"
+        },
+        {
+          "week": 6,
+          "date": "2027-02-13",
+          "day": "Sat",
+          "passage": "Psalm 136:1-16",
+          "redemptiveFocus": "Saturday Praise: His Steadfast Love Endures Forever",
+          "kidsLine": "Give thanks to the Lord, for His lovingkindness lasts forever!",
+          "podcast": "06:06"
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Wilderness Provision & Law at Mount Sinai",
+      "books": "Exodus & Psalms",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-20",
+      "podcasts": "07:01-06",
+      "days": [
+        {
+          "week": 7,
+          "date": "2027-02-15",
+          "day": "Mon",
+          "passage": "Exodus 15:22-27; 16:1-15",
+          "redemptiveFocus": "Bitter Water Made Sweet & Manna from Heaven",
+          "kidsLine": "Jesus is the true Bread of Life who satisfies our hunger.",
+          "podcast": "07:01"
+        },
+        {
+          "week": 7,
+          "date": "2027-02-16",
+          "day": "Tue",
+          "passage": "Exodus 17:1-7",
+          "redemptiveFocus": "Water from the Rock at Rephidim",
+          "kidsLine": "Christ is the spiritual Rock who gives living water to drink!",
+          "podcast": "07:02"
+        },
+        {
+          "week": 7,
+          "date": "2027-02-17",
+          "day": "Wed",
+          "passage": "Exodus 19:1-8, 16-20",
+          "redemptiveFocus": "Arrival at Mount Sinai: A Holy Kingdom of Priests",
+          "kidsLine": "God makes His redeemed people a holy priesthood to serve Him.",
+          "podcast": "07:03"
+        },
+        {
+          "week": 7,
+          "date": "2027-02-18",
+          "day": "Thu",
+          "passage": "Exodus 20:1-17",
+          "redemptiveFocus": "The Ten Commandments: God's Holy Law",
+          "kidsLine": "God's law shows us how to love Him and love our neighbor.",
+          "podcast": "07:04"
+        },
+        {
+          "week": 7,
+          "date": "2027-02-19",
+          "day": "Fri",
+          "passage": "Exodus 24:1-11",
+          "redemptiveFocus": "Covenant Confirmed with Blood & Feast on Mountain",
+          "kidsLine": "God makes a solemn covenant with His people sealed with blood.",
+          "podcast": "07:05"
+        },
+        {
+          "week": 7,
+          "date": "2027-02-20",
+          "day": "Sat",
+          "passage": "Psalm 19:1-14",
+          "redemptiveFocus": "Saturday Praise: The Law of the Lord Is Perfect",
+          "kidsLine": "God's word is sweeter than honey and gives wisdom to our hearts!",
+          "podcast": "07:06"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "The Tabernacle & Blood Atonement",
+      "books": "Exodus, Leviticus, & Psalms",
+      "startDate": "2027-02-22",
+      "endDate": "2027-02-27",
+      "podcasts": "08:01-06",
+      "days": [
+        {
+          "week": 8,
+          "date": "2027-02-22",
+          "day": "Mon",
+          "passage": "Exodus 25:1-9, 22",
+          "redemptiveFocus": "Tabernacle Instructions: God Dwelling Among Men",
+          "kidsLine": "God desires to live in the middle of His holy people.",
+          "podcast": "08:01"
+        },
+        {
+          "week": 8,
+          "date": "2027-02-23",
+          "day": "Tue",
+          "passage": "Exodus 32:1-14",
+          "redemptiveFocus": "The Golden Calf & Moses's Intercession",
+          "kidsLine": "Moses prayed for sinful Israel, pointing to Jesus our Intercessor.",
+          "podcast": "08:02"
+        },
+        {
+          "week": 8,
+          "date": "2027-02-24",
+          "day": "Wed",
+          "passage": "Exodus 40:17-38",
+          "redemptiveFocus": "Tabernacle Completed & Glory Fills the Tent",
+          "kidsLine": "God's shining glory comes down to stay with His people.",
+          "podcast": "08:03"
+        },
+        {
+          "week": 8,
+          "date": "2027-02-25",
+          "day": "Thu",
+          "passage": "Leviticus 1:1-9; 4:27-31",
+          "redemptiveFocus": "The Burnt Offering & Sacrifices for Sin",
+          "kidsLine": "Animal sacrifices showed that sin requires a substitute blood payment.",
+          "podcast": "08:04"
+        },
+        {
+          "week": 8,
+          "date": "2027-02-26",
+          "day": "Fri",
+          "passage": "Leviticus 16:1-10, 20-22",
+          "redemptiveFocus": "The Day of Atonement & Scapegoat",
+          "kidsLine": "Jesus carries all our sins far away so we are forgiven!",
+          "podcast": "08:05"
+        },
+        {
+          "week": 8,
+          "date": "2027-02-27",
+          "day": "Sat",
+          "passage": "Psalm 51:1-12",
+          "redemptiveFocus": "Saturday Praise: Create in Me a Clean Heart",
+          "kidsLine": "God forgives our sins when we pray with a humble heart.",
+          "podcast": "08:06"
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Wilderness Wandering & Covenant Loyalty",
+      "books": "Numbers & Psalms",
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-06",
+      "podcasts": "09:01-06",
+      "days": [
+        {
+          "week": 9,
+          "date": "2027-03-01",
+          "day": "Mon",
+          "passage": "Numbers 6:22-27",
+          "redemptiveFocus": "The Aaronic Blessing over Covenant Families",
+          "kidsLine": "The Lord bless you and keep you and give you His peace!",
+          "podcast": "09:01"
+        },
+        {
+          "week": 9,
+          "date": "2027-03-02",
+          "day": "Tue",
+          "passage": "Numbers 9:15-23",
+          "redemptiveFocus": "Following the Cloud of God's Presence",
+          "kidsLine": "We follow Jesus wherever He leads us every single day.",
+          "podcast": "09:02"
+        },
+        {
+          "week": 9,
+          "date": "2027-03-03",
+          "day": "Wed",
+          "passage": "Numbers 11:1-15, 31-34",
+          "redemptiveFocus": "Complaining in the Wilderness & Quail Sent",
+          "kidsLine": "God wants us to be thankful for His daily care instead of grumbling.",
+          "podcast": "09:03"
+        },
+        {
+          "week": 9,
+          "date": "2027-03-04",
+          "day": "Thu",
+          "passage": "Numbers 13:17-33",
+          "redemptiveFocus": "The Twelve Spies & Report of Canaan",
+          "kidsLine": "Joshua and Caleb trusted God's promise when others were afraid.",
+          "podcast": "09:04"
+        },
+        {
+          "week": 9,
+          "date": "2027-03-05",
+          "day": "Fri",
+          "passage": "Numbers 14:1-24",
+          "redemptiveFocus": "Israel's Rebellion & 40-Year Wilderness Judgment",
+          "kidsLine": "Unbelief brings sadness, but God remains faithful to His word.",
+          "podcast": "09:05"
+        },
+        {
+          "week": 9,
+          "date": "2027-03-06",
+          "day": "Sat",
+          "passage": "Psalm 90:1-17",
+          "redemptiveFocus": "Saturday Praise: Lord, You Have Been Our Dwelling Place",
+          "kidsLine": "Teach us to number our days that we may get a heart of wisdom!",
+          "podcast": "09:06"
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "title": "The Bronze Serpent & Promised Land Prep",
+      "books": "Numbers, Deuteronomy, & Psalms",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-13",
+      "podcasts": "10:01-06",
+      "days": [
+        {
+          "week": 10,
+          "date": "2027-03-08",
+          "day": "Mon",
+          "passage": "Numbers 20:1-13",
+          "redemptiveFocus": "Water from the Rock at Kadesh & Moses's Sin",
+          "kidsLine": "Moses sinned at the rock, showing that even great leaders need a Savior.",
+          "podcast": "10:01"
+        },
+        {
+          "week": 10,
+          "date": "2027-03-09",
+          "day": "Tue",
+          "passage": "Numbers 21:4-9",
+          "redemptiveFocus": "The Bronze Serpent Raised in the Wilderness",
+          "kidsLine": "Whoever looked at the bronze serpent lived, just as we look to Jesus!",
+          "podcast": "10:02"
+        },
+        {
+          "week": 10,
+          "date": "2027-03-10",
+          "day": "Wed",
+          "passage": "Numbers 24:14-19",
+          "redemptiveFocus": "Balaam's Prophecy: A Star Out of Jacob",
+          "kidsLine": "A royal Star and Scepter will rise out of Israel to rule!",
+          "podcast": "10:03"
+        },
+        {
+          "week": 10,
+          "date": "2027-03-11",
+          "day": "Thu",
+          "passage": "Numbers 27:12-23",
+          "redemptiveFocus": "Joshua Commissioned as Moses's Successor",
+          "kidsLine": "God provides new shepherd leaders to guide His flock.",
+          "podcast": "10:04"
+        },
+        {
+          "week": 10,
+          "date": "2027-03-12",
+          "day": "Fri",
+          "passage": "Deuteronomy 1:1-8, 29-33",
+          "redemptiveFocus": "Moses Reminds Israel of God's Faithfulness",
+          "kidsLine": "God carried Israel in the wilderness like a father carries his son.",
+          "podcast": "10:05"
+        },
+        {
+          "week": 10,
+          "date": "2027-03-13",
+          "day": "Sat",
+          "passage": "Psalm 91:1-16",
+          "redemptiveFocus": "Saturday Praise: He Who Dwells in the Shelter of the Most High",
+          "kidsLine": "God shelters us under His wings and keeps us safe!",
+          "podcast": "10:06"
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "title": "Deuteronomy & The Great Shema",
+      "books": "Deuteronomy & Psalms",
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-20",
+      "podcasts": "11:01-06",
+      "days": [
+        {
+          "week": 11,
+          "date": "2027-03-15",
+          "day": "Mon",
+          "passage": "Deuteronomy 4:1-10",
+          "redemptiveFocus": "Keep God's Statutes & Teach Them to Children",
+          "kidsLine": "Parents are called to teach God's wonderful word to their children.",
+          "podcast": "11:01"
+        },
+        {
+          "week": 11,
+          "date": "2027-03-16",
+          "day": "Tue",
+          "passage": "Deuteronomy 5:1-22",
+          "redemptiveFocus": "Ten Commandments Repeated for New Generation",
+          "kidsLine": "God gives us His holy law so that it may go well with us.",
+          "podcast": "11:02"
+        },
+        {
+          "week": 11,
+          "date": "2027-03-17",
+          "day": "Wed",
+          "passage": "Deuteronomy 6:1-15",
+          "redemptiveFocus": "The Shema: Love the Lord with All Your Heart",
+          "kidsLine": "Hear, O Israel: Love the Lord your God with all your heart!",
+          "podcast": "11:03"
+        },
+        {
+          "week": 11,
+          "date": "2027-03-18",
+          "day": "Thu",
+          "passage": "Deuteronomy 7:6-11",
+          "redemptiveFocus": "Chosen Not for Greatness, But by God's Love",
+          "kidsLine": "God set His love on us because He is faithful to His promise.",
+          "podcast": "11:04"
+        },
+        {
+          "week": 11,
+          "date": "2027-03-19",
+          "day": "Fri",
+          "passage": "Deuteronomy 8:1-11, 17-20",
+          "redemptiveFocus": "Do Not Forget the Lord Your God in Prosperity",
+          "kidsLine": "Man does not live by bread alone, but by every word from God.",
+          "podcast": "11:05"
+        },
+        {
+          "week": 11,
+          "date": "2027-03-20",
+          "day": "Sat",
+          "passage": "Psalm 119:1-16",
+          "redemptiveFocus": "Saturday Praise: How Can a Young Man Keep His Way Pure?",
+          "kidsLine": "I have stored up your word in my heart that I might not sin!",
+          "podcast": "11:06"
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "title": "Covenant Blessings, Curses, & Circumcision of Heart",
+      "books": "Deuteronomy & Psalms",
+      "startDate": "2027-03-22",
+      "endDate": "2027-03-27",
+      "podcasts": "12:01-06",
+      "days": [
+        {
+          "week": 12,
+          "date": "2027-03-22",
+          "day": "Mon",
+          "passage": "Deuteronomy 10:12-22",
+          "redemptiveFocus": "Circumcise Your Heart & Walk in His Ways",
+          "kidsLine": "God wants an obedient, loving heart that cares for others.",
+          "podcast": "12:01"
+        },
+        {
+          "week": 12,
+          "date": "2027-03-23",
+          "day": "Tue",
+          "passage": "Deuteronomy 18:15-22",
+          "redemptiveFocus": "A Prophet Like Moses Raised Up",
+          "kidsLine": "Jesus is the Great Prophet who speaks God's words perfectly.",
+          "podcast": "12:02"
+        },
+        {
+          "week": 12,
+          "date": "2027-03-24",
+          "day": "Wed",
+          "passage": "Deuteronomy 28:1-14",
+          "redemptiveFocus": "Blessings for Covenant Obedience",
+          "kidsLine": "God pours out rich blessings when His people walk in His ways.",
+          "podcast": "12:03"
+        },
+        {
+          "week": 12,
+          "date": "2027-03-25",
+          "day": "Thu",
+          "passage": "Deuteronomy 30:1-10",
+          "redemptiveFocus": "Repentance, Restoration, & Heart Circumcision",
+          "kidsLine": "God circumcises our hearts so that we can love Him and live.",
+          "podcast": "12:04"
+        },
+        {
+          "week": 12,
+          "date": "2027-03-26",
+          "day": "Fri",
+          "passage": "Deuteronomy 30:11-20",
+          "redemptiveFocus": "Choose Life That You & Your Seed May Live",
+          "kidsLine": "Choosing God's word is choosing true life and blessing!",
+          "podcast": "12:05"
+        },
+        {
+          "week": 12,
+          "date": "2027-03-27",
+          "day": "Sat",
+          "passage": "Psalm 119:97-112",
+          "redemptiveFocus": "Saturday Praise: Your Word Is a Lamp to My Feet",
+          "kidsLine": "Your word is a guiding light for our path every single day.",
+          "podcast": "12:06"
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "title": "Death of Moses & Crossing into Canaan",
+      "books": "Deuteronomy, Joshua, & Psalms",
+      "startDate": "2027-03-29",
+      "endDate": "2027-04-03",
+      "podcasts": "13:01-06",
+      "days": [
+        {
+          "week": 13,
+          "date": "2027-03-29",
+          "day": "Mon",
+          "passage": "Deuteronomy 31:1-8",
+          "redemptiveFocus": "Be Strong & Courageous: God Goes with You",
+          "kidsLine": "The Lord will never leave you nor forsake you!",
+          "podcast": "13:01"
+        },
+        {
+          "week": 13,
+          "date": "2027-03-30",
+          "day": "Tue",
+          "passage": "Deuteronomy 32:1-4, 9-12",
+          "redemptiveFocus": "The Song of Moses: God the Faithful Rock",
+          "kidsLine": "God is our unshakeable Rock whose work is perfect and just.",
+          "podcast": "13:02"
+        },
+        {
+          "week": 13,
+          "date": "2027-03-31",
+          "day": "Wed",
+          "passage": "Deuteronomy 34:1-12",
+          "redemptiveFocus": "Death of Moses on Mount Nebo",
+          "kidsLine": "Moses died looking at the Promised Land, pointing to Jesus who leads us in.",
+          "podcast": "13:03"
+        },
+        {
+          "week": 13,
+          "date": "2027-04-01",
+          "day": "Thu",
+          "passage": "Joshua 1:1-9",
+          "redemptiveFocus": "Joshua Charged: Meditate on the Book of the Law",
+          "kidsLine": "Meditate on God's word day and night to be strong and brave!",
+          "podcast": "13:04"
+        },
+        {
+          "week": 13,
+          "date": "2027-04-02",
+          "day": "Fri",
+          "passage": "Joshua 2:1-14; 6:22-25",
+          "redemptiveFocus": "Rahab's Faith & Preservation in Jericho",
+          "kidsLine": "Rahab trusted God and was saved, joining the family of Jesus!",
+          "podcast": "13:05"
+        },
+        {
+          "week": 13,
+          "date": "2027-04-03",
+          "day": "Sat",
+          "passage": "Psalm 66:1-12",
+          "redemptiveFocus": "Saturday Praise: Shout for Joy to God, All the Earth!",
+          "kidsLine": "Come and see what God has done; He is awesome in His deeds!",
+          "podcast": "13:06"
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "title": "Conquest of Canaan & Jericho",
+      "books": "Joshua & Psalms",
+      "startDate": "2027-04-05",
+      "endDate": "2027-04-10",
+      "podcasts": "14:01-06",
+      "days": [
+        {
+          "week": 14,
+          "date": "2027-04-05",
+          "day": "Mon",
+          "passage": "Joshua 3:1-17",
+          "redemptiveFocus": "Crossing the Jordan River on Dry Ground",
+          "kidsLine": "God stops the flowing river so His people can enter Canaan.",
+          "podcast": "14:01"
+        },
+        {
+          "week": 14,
+          "date": "2027-04-06",
+          "day": "Tue",
+          "passage": "Joshua 4:1-9, 19-24",
+          "redemptiveFocus": "Twelve Memorial Stones from the Jordan",
+          "kidsLine": "Memorial stones remind future children of God's mighty miracles.",
+          "podcast": "14:02"
+        },
+        {
+          "week": 14,
+          "date": "2027-04-07",
+          "day": "Wed",
+          "passage": "Joshua 5:10-15",
+          "redemptiveFocus": "Commander of the Lord's Army Appears",
+          "kidsLine": "Jesus is the heavenly Commander who leads His church in victory.",
+          "podcast": "14:03"
+        },
+        {
+          "week": 14,
+          "date": "2027-04-08",
+          "day": "Thu",
+          "passage": "Joshua 6:1-20",
+          "redemptiveFocus": "Walls of Jericho Fall Down Flat",
+          "kidsLine": "Jericho's walls fell by faith when the trumpets sounded!",
+          "podcast": "14:04"
+        },
+        {
+          "week": 14,
+          "date": "2027-04-09",
+          "day": "Fri",
+          "passage": "Joshua 24:1-18",
+          "redemptiveFocus": "Joshua's Covenant Renewal: As for Me & My House",
+          "kidsLine": "As for me and my house, we will serve the Lord!",
+          "podcast": "14:05"
+        },
+        {
+          "week": 14,
+          "date": "2027-04-10",
+          "day": "Sat",
+          "passage": "Psalm 44:1-8",
+          "redemptiveFocus": "Saturday Praise: Not by Sword, But by Your Right Hand",
+          "kidsLine": "In God we boast all day long, for He wins the battle for us!",
+          "podcast": "14:06"
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "title": "The Judges & Cycle of Rebellion",
+      "books": "Judges & Psalms",
+      "startDate": "2027-04-12",
+      "endDate": "2027-04-17",
+      "podcasts": "15:01-06",
+      "days": [
+        {
+          "week": 15,
+          "date": "2027-04-12",
+          "day": "Mon",
+          "passage": "Judges 2:6-19",
+          "redemptiveFocus": "A New Generation Arises & Cycle of Sin",
+          "kidsLine": "When people forget God, trouble comes; but God sends deliverers.",
+          "podcast": "15:01"
+        },
+        {
+          "week": 15,
+          "date": "2027-04-13",
+          "day": "Tue",
+          "passage": "Judges 4:1-9; 5:1-3",
+          "redemptiveFocus": "Deborah & Barak: Victory over Sisera",
+          "kidsLine": "God gives victory through unexpected servant leaders.",
+          "podcast": "15:02"
+        },
+        {
+          "week": 15,
+          "date": "2027-04-14",
+          "day": "Wed",
+          "passage": "Judges 6:11-24",
+          "redemptiveFocus": "Call of Gideon: The Lord Is Peace",
+          "kidsLine": "God uses weak people to show His great strength and power.",
+          "podcast": "15:03"
+        },
+        {
+          "week": 15,
+          "date": "2027-04-15",
+          "day": "Thu",
+          "passage": "Judges 7:1-8, 16-22",
+          "redemptiveFocus": "Gideon's 300 Men Defeat Midianites",
+          "kidsLine": "God wins the war with just 300 men so He gets all the glory!",
+          "podcast": "15:04"
+        },
+        {
+          "week": 15,
+          "date": "2027-04-16",
+          "day": "Fri",
+          "passage": "Judges 16:23-31",
+          "redemptiveFocus": "Samson's Final Victory & Death",
+          "kidsLine": "Even flawed judges point to Christ who lays down His life to save us.",
+          "podcast": "15:05"
+        },
+        {
+          "week": 15,
+          "date": "2027-04-17",
+          "day": "Sat",
+          "passage": "Psalm 106:34-48",
+          "redemptiveFocus": "Saturday Praise: Save Us, O Lord Our God!",
+          "kidsLine": "Save us, Lord, and gather us that we may give thanks to your name!",
+          "podcast": "15:06"
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "title": "Ruth, Samuel, & Hope in Dark Days",
+      "books": "Ruth, 1 Samuel, & Psalms",
+      "startDate": "2027-04-19",
+      "endDate": "2027-04-24",
+      "podcasts": "16:01-06",
+      "days": [
+        {
+          "week": 16,
+          "date": "2027-04-19",
+          "day": "Mon",
+          "passage": "Ruth 1:1-18",
+          "redemptiveFocus": "Ruth's Loyalty to Naomi: Your God My God",
+          "kidsLine": "Where you go I will go, and your God will be my God!",
+          "podcast": "16:01"
+        },
+        {
+          "week": 16,
+          "date": "2027-04-20",
+          "day": "Tue",
+          "passage": "Ruth 2:1-12; 4:13-17",
+          "redemptiveFocus": "Boaz the Kinsman-Redeemer & Ancestry of David",
+          "kidsLine": "Boaz redeems Ruth, pointing to Jesus our Kinsman-Redeemer!",
+          "podcast": "16:02"
+        },
+        {
+          "week": 16,
+          "date": "2027-04-21",
+          "day": "Wed",
+          "passage": "1 Samuel 1:9-20, 26-28",
+          "redemptiveFocus": "Hannah's Prayer & Dedication of Samuel",
+          "kidsLine": "Hannah prayed for a son and gave him to serve the Lord forever.",
+          "podcast": "16:03"
+        },
+        {
+          "week": 16,
+          "date": "2027-04-22",
+          "day": "Thu",
+          "passage": "1 Samuel 2:1-10",
+          "redemptiveFocus": "Hannah's Song: God Exalts the Humble",
+          "kidsLine": "God lifts up the humble and gives strength to His anointed King!",
+          "podcast": "16:04"
+        },
+        {
+          "week": 16,
+          "date": "2027-04-23",
+          "day": "Fri",
+          "passage": "1 Samuel 3:1-21",
+          "redemptiveFocus": "The Lord Calls Young Samuel in the Night",
+          "kidsLine": "Speak, Lord, for your servant is listening!",
+          "podcast": "16:05"
+        },
+        {
+          "week": 16,
+          "date": "2027-04-24",
+          "day": "Sat",
+          "passage": "Psalm 113:1-9",
+          "redemptiveFocus": "Saturday Praise: God Raises the Poor from the Dust",
+          "kidsLine": "Praise the Lord who lifts up the needy and sits on high!",
+          "podcast": "16:06"
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "title": "Saul, David, & The Davidic Covenant",
+      "books": "1 & 2 Samuel, & Psalms",
+      "startDate": "2027-04-26",
+      "endDate": "2027-05-01",
+      "podcasts": "17:01-06",
+      "days": [
+        {
+          "week": 17,
+          "date": "2027-04-26",
+          "day": "Mon",
+          "passage": "1 Samuel 16:1-13",
+          "redemptiveFocus": "David Anointed King: God Looks at the Heart",
+          "kidsLine": "Man looks on the outward appearance, but God looks at the heart.",
+          "podcast": "17:01"
+        },
+        {
+          "week": 17,
+          "date": "2027-04-27",
+          "day": "Tue",
+          "passage": "1 Samuel 17:32-51",
+          "redemptiveFocus": "David Defeats Goliath with Sling & Stone",
+          "kidsLine": "The battle is the Lord's, and He rescues us from gigantic enemies!",
+          "podcast": "17:02"
+        },
+        {
+          "week": 17,
+          "date": "2027-04-28",
+          "day": "Wed",
+          "passage": "2 Samuel 5:1-12",
+          "redemptiveFocus": "David Crowned King over All Israel in Zion",
+          "kidsLine": "God establishes King David in Jerusalem to shepherd His people.",
+          "podcast": "17:03"
+        },
+        {
+          "week": 17,
+          "date": "2027-04-29",
+          "day": "Thu",
+          "passage": "2 Samuel 7:1-17",
+          "redemptiveFocus": "The Davidic Covenant: An Everlasting Throne",
+          "kidsLine": "God promises David an everlasting kingdom, fulfilled in King Jesus!",
+          "podcast": "17:04"
+        },
+        {
+          "week": 17,
+          "date": "2027-04-30",
+          "day": "Fri",
+          "passage": "2 Samuel 7:18-29",
+          "redemptiveFocus": "David's Prayer of Thanksgiving for the Promise",
+          "kidsLine": "Who am I, O Lord God, that you have brought me this far?",
+          "podcast": "17:05"
+        },
+        {
+          "week": 17,
+          "date": "2027-05-01",
+          "day": "Sat",
+          "passage": "Psalm 89:1-8, 20-29",
+          "redemptiveFocus": "Saturday Praise: I Will Sing of God's Covenant with David",
+          "kidsLine": "God's covenant with His anointed King stands firm forever!",
+          "podcast": "17:06"
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "title": "Solomon's Wisdom & Temple Dedication",
+      "books": "1 Kings & Psalms",
+      "startDate": "2027-05-03",
+      "endDate": "2027-05-08",
+      "podcasts": "18:01-06",
+      "days": [
+        {
+          "week": 18,
+          "date": "2027-05-03",
+          "day": "Mon",
+          "passage": "1 Kings 3:3-15",
+          "redemptiveFocus": "Solomon Asks for Wisdom to Govern Israel",
+          "kidsLine": "Wisdom is better than gold; ask God for a wise and understanding heart!",
+          "podcast": "18:01"
+        },
+        {
+          "week": 18,
+          "date": "2027-05-04",
+          "day": "Tue",
+          "passage": "1 Kings 6:1, 11-14",
+          "redemptiveFocus": "Building the House of the Lord",
+          "kidsLine": "Solomon builds a glorious temple where God's name resides.",
+          "podcast": "18:02"
+        },
+        {
+          "week": 18,
+          "date": "2027-05-05",
+          "day": "Wed",
+          "passage": "1 Kings 8:22-30, 54-61",
+          "redemptiveFocus": "Solomon's Temple Prayer & Blessing",
+          "kidsLine": "No word has failed of all God's good promises!",
+          "podcast": "18:03"
+        },
+        {
+          "week": 18,
+          "date": "2027-05-06",
+          "day": "Thu",
+          "passage": "1 Kings 10:1-9",
+          "redemptiveFocus": "Queen of Sheba Visits & Praises God's Wisdom",
+          "kidsLine": "People came from afar to hear royal wisdom, but Jesus is greater!",
+          "podcast": "18:04"
+        },
+        {
+          "week": 18,
+          "date": "2027-05-07",
+          "day": "Fri",
+          "passage": "1 Kings 11:1-13",
+          "redemptiveFocus": "Solomon's Heart Turns Away & Kingdom Divided",
+          "kidsLine": "Sin splits the kingdom, but God preserves a remnant for David's sake.",
+          "podcast": "18:05"
+        },
+        {
+          "week": 18,
+          "date": "2027-05-08",
+          "day": "Sat",
+          "passage": "Psalm 72:1-19",
+          "redemptiveFocus": "Saturday Praise: May the King Rule in Righteousness",
+          "kidsLine": "Blessed be the Lord God of Israel, who alone does wondrous things!",
+          "podcast": "18:06"
+        }
+      ]
+    },
+    {
+      "week": 19,
+      "title": "Divided Kingdom & Elijah the Prophet",
+      "books": "1 Kings & Psalms",
+      "startDate": "2027-05-10",
+      "endDate": "2027-05-15",
+      "podcasts": "19:01-06",
+      "days": [
+        {
+          "week": 19,
+          "date": "2027-05-10",
+          "day": "Mon",
+          "passage": "1 Kings 12:1-17",
+          "redemptiveFocus": "Rehoboam's Folly & Kingdom Splits in Two",
+          "kidsLine": "Pride causes division, but God's plan marches forward.",
+          "podcast": "19:01"
+        },
+        {
+          "week": 19,
+          "date": "2027-05-11",
+          "day": "Tue",
+          "passage": "1 Kings 17:1-16",
+          "redemptiveFocus": "Elijah Fed by Ravens & Widow's Jar of Flour",
+          "kidsLine": "God cares for His faithful servants and provides food every day.",
+          "podcast": "19:02"
+        },
+        {
+          "week": 19,
+          "date": "2027-05-12",
+          "day": "Wed",
+          "passage": "1 Kings 18:20-39",
+          "redemptiveFocus": "Elijah on Mount Carmel: The Lord He Is God!",
+          "kidsLine": "Fire comes down from heaven: The Lord, He is God!",
+          "podcast": "19:03"
+        },
+        {
+          "week": 19,
+          "date": "2027-05-13",
+          "day": "Thu",
+          "passage": "1 Kings 19:1-18",
+          "redemptiveFocus": "The Still Small Voice at Mount Horeb",
+          "kidsLine": "God comforts Elijah with a gentle whisper and promises a remnant.",
+          "podcast": "19:04"
+        },
+        {
+          "week": 19,
+          "date": "2027-05-14",
+          "day": "Fri",
+          "passage": "2 Kings 2:1-15",
+          "redemptiveFocus": "Elijah Taken to Heaven in Chariot of Fire",
+          "kidsLine": "Elisha receives a double portion of Elijah's prophetic spirit.",
+          "podcast": "19:05"
+        },
+        {
+          "week": 19,
+          "date": "2027-05-15",
+          "day": "Sat",
+          "passage": "Psalm 115:1-18",
+          "redemptiveFocus": "Saturday Praise: Not to Us, O Lord, But to Your Name Give Glory!",
+          "kidsLine": "Our God is in the heavens; He does all that He pleases!",
+          "podcast": "19:06"
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "title": "Elisha's Miracles & Prophets to Israel",
+      "books": "2 Kings, Amos, & Psalms",
+      "startDate": "2027-05-17",
+      "endDate": "2027-05-22",
+      "podcasts": "20:01-06",
+      "days": [
+        {
+          "week": 20,
+          "date": "2027-05-17",
+          "day": "Mon",
+          "passage": "2 Kings 4:1-7, 32-37",
+          "redemptiveFocus": "Elisha & the Widow's Oil / Shunammite's Son",
+          "kidsLine": "God shows His life-giving resurrection power through Elisha.",
+          "podcast": "20:01"
+        },
+        {
+          "week": 20,
+          "date": "2027-05-18",
+          "day": "Tue",
+          "passage": "2 Kings 5:1-15",
+          "redemptiveFocus": "Naaman Healed of Leprosy in the Jordan",
+          "kidsLine": "Washing in the river heals Naaman, showing God's grace to Gentiles!",
+          "podcast": "20:02"
+        },
+        {
+          "week": 20,
+          "date": "2027-05-19",
+          "day": "Wed",
+          "passage": "2 Kings 6:8-23",
+          "redemptiveFocus": "Chariots of Fire Around Elisha at Dothan",
+          "kidsLine": "Those who are with us are more than those who are with them!",
+          "podcast": "20:03"
+        },
+        {
+          "week": 20,
+          "date": "2027-05-20",
+          "day": "Thu",
+          "passage": "Amos 5:11-15, 21-24",
+          "redemptiveFocus": "Amos Warns Israel: Let Justice Roll Down",
+          "kidsLine": "God hates fake worship; He wants justice and righteous living.",
+          "podcast": "20:04"
+        },
+        {
+          "week": 20,
+          "date": "2027-05-21",
+          "day": "Fri",
+          "passage": "Hosea 11:1-11",
+          "redemptiveFocus": "Hosea: God's Yearning Love for Wayward Israel",
+          "kidsLine": "How can I give you up, O Ephraim? God's mercy triumphs!",
+          "podcast": "20:05"
+        },
+        {
+          "week": 20,
+          "date": "2027-05-22",
+          "day": "Sat",
+          "passage": "Psalm 146:1-10",
+          "redemptiveFocus": "Saturday Praise: Do Not Put Trust in Princes",
+          "kidsLine": "Blessed is he whose help is the God of Jacob!",
+          "podcast": "20:06"
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "title": "Isaiah's Holy Vision & Immanuel Promise",
+      "books": "Isaiah & Psalms",
+      "startDate": "2027-05-24",
+      "endDate": "2027-05-29",
+      "podcasts": "21:01-06",
+      "days": [
+        {
+          "week": 21,
+          "date": "2027-05-24",
+          "day": "Mon",
+          "passage": "Isaiah 1:10-20",
+          "redemptiveFocus": "Wash Yourselves & Reason Together: Sins Like Scarlet",
+          "kidsLine": "Though your sins are like scarlet, they shall be as white as snow!",
+          "podcast": "21:01"
+        },
+        {
+          "week": 21,
+          "date": "2027-05-25",
+          "day": "Tue",
+          "passage": "Isaiah 6:1-8",
+          "redemptiveFocus": "Isaiah's Vision of Holy God: Here Am I, Send Me!",
+          "kidsLine": "Holy, holy, holy is the Lord of hosts; the whole earth is full of His glory!",
+          "podcast": "21:02"
+        },
+        {
+          "week": 21,
+          "date": "2027-05-26",
+          "day": "Wed",
+          "passage": "Isaiah 7:10-14",
+          "redemptiveFocus": "The Immanuel Sign: Born of a Virgin",
+          "kidsLine": "A virgin shall conceive and bear a Son named Immanuel: God with us!",
+          "podcast": "21:03"
+        },
+        {
+          "week": 21,
+          "date": "2027-05-27",
+          "day": "Thu",
+          "passage": "Isaiah 9:1-7",
+          "redemptiveFocus": "Unto Us a Child Is Born: Prince of Peace",
+          "kidsLine": "For unto us a Child is born, and His kingdom will never end!",
+          "podcast": "21:04"
+        },
+        {
+          "week": 21,
+          "date": "2027-05-28",
+          "day": "Fri",
+          "passage": "Isaiah 11:1-10",
+          "redemptiveFocus": "A Shoot from the Stump of Jesse & Peaceable Kingdom",
+          "kidsLine": "The Holy Spirit rests on Jesus, the righteous Branch of David.",
+          "podcast": "21:05"
+        },
+        {
+          "week": 21,
+          "date": "2027-05-29",
+          "day": "Sat",
+          "passage": "Psalm 46:1-11",
+          "redemptiveFocus": "Saturday Praise: God Is Our Refuge & Strength",
+          "kidsLine": "Be still and know that I am God; I will be exalted among the nations!",
+          "podcast": "21:06"
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "title": "Reform in Judah & Isaiah's Suffering Servant",
+      "books": "2 Kings, Isaiah, & Psalms",
+      "startDate": "2027-05-31",
+      "endDate": "2027-06-05",
+      "podcasts": "22:01-06",
+      "days": [
+        {
+          "week": 22,
+          "date": "2027-05-31",
+          "day": "Mon",
+          "passage": "2 Kings 18:1-8; 19:14-19",
+          "redemptiveFocus": "Hezekiah's Faith & Deliverance from Assyria",
+          "kidsLine": "Hezekiah prayed, and God rescued Jerusalem.",
+          "podcast": "22:01"
+        },
+        {
+          "week": 22,
+          "date": "2027-06-01",
+          "day": "Tue",
+          "passage": "Isaiah 40:1-11, 28-31",
+          "redemptiveFocus": "Comfort My People & Those Who Wait on the Lord",
+          "kidsLine": "They who wait upon the Lord shall renew their strength like eagles!",
+          "podcast": "22:02"
+        },
+        {
+          "week": 22,
+          "date": "2027-06-02",
+          "day": "Wed",
+          "passage": "Isaiah 42:1-9",
+          "redemptiveFocus": "The Lord's Chosen Servant: Light to Nations",
+          "kidsLine": "Jesus is the gentle Servant who brings light and justice to the world.",
+          "podcast": "22:03"
+        },
+        {
+          "week": 22,
+          "date": "2027-06-03",
+          "day": "Thu",
+          "passage": "Isaiah 53:1-12",
+          "redemptiveFocus": "The Suffering Servant Wounded for Our Sin",
+          "kidsLine": "He was pierced for our transgressions and crushed for our sins.",
+          "podcast": "22:04"
+        },
+        {
+          "week": 22,
+          "date": "2027-06-04",
+          "day": "Fri",
+          "passage": "Isaiah 55:1-11",
+          "redemptiveFocus": "Come to the Waters & God's Word Accomplishes Purpose",
+          "kidsLine": "God's word never returns void; it always finishes His work!",
+          "podcast": "22:05"
+        },
+        {
+          "week": 22,
+          "date": "2027-06-05",
+          "day": "Sat",
+          "passage": "Psalm 103:1-14",
+          "redemptiveFocus": "Saturday Praise: Bless the Lord, O My Soul!",
+          "kidsLine": "He forgives all your iniquity and heals all your diseases!",
+          "podcast": "22:06"
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "title": "Josiah's Covenant Renewal & Jeremiah's Call",
+      "books": "2 Kings, Jeremiah, & Psalms",
+      "startDate": "2027-06-07",
+      "endDate": "2027-06-12",
+      "podcasts": "23:01-06",
+      "days": [
+        {
+          "week": 23,
+          "date": "2027-06-07",
+          "day": "Mon",
+          "passage": "2 Kings 22:1-13",
+          "redemptiveFocus": "Young King Josiah Finds the Lost Law Book",
+          "kidsLine": "When God's word was read, King Josiah wept and repented.",
+          "podcast": "23:01"
+        },
+        {
+          "week": 23,
+          "date": "2027-06-08",
+          "day": "Tue",
+          "passage": "2 Kings 23:1-6, 21-25",
+          "redemptiveFocus": "Josiah Cleanses the Temple & Keeps Passover",
+          "kidsLine": "Josiah turned to the Lord with all his heart, soul, and might.",
+          "podcast": "23:02"
+        },
+        {
+          "week": 23,
+          "date": "2027-06-09",
+          "day": "Wed",
+          "passage": "Jeremiah 1:1-12",
+          "redemptiveFocus": "Call of Jeremiah: Before You Were Formed I Knew You",
+          "kidsLine": "God knew Jeremiah before birth and set him apart to preach.",
+          "podcast": "23:03"
+        },
+        {
+          "week": 23,
+          "date": "2027-06-10",
+          "day": "Thu",
+          "passage": "Jeremiah 7:1-15",
+          "redemptiveFocus": "The Temple Sermon: True Repentance Demanded",
+          "kidsLine": "Going to church isn't enough; God wants obedient hearts.",
+          "podcast": "23:04"
+        },
+        {
+          "week": 23,
+          "date": "2027-06-11",
+          "day": "Fri",
+          "passage": "Jeremiah 17:5-10",
+          "redemptiveFocus": "Tree Planted by Water vs Cursed Bush",
+          "kidsLine": "Blessed is the person who trusts in the Lord like a green tree.",
+          "podcast": "23:05"
+        },
+        {
+          "week": 23,
+          "date": "2027-06-12",
+          "day": "Sat",
+          "passage": "Psalm 1:1-6",
+          "redemptiveFocus": "Saturday Praise: Blessed Is the Man Who Delights in God's Law",
+          "kidsLine": "The righteous delight in God's law day and night!",
+          "podcast": "23:06"
+        }
+      ]
+    },
+    {
+      "week": 24,
+      "title": "Jeremiah & The Promised New Covenant",
+      "books": "Jeremiah & Psalms",
+      "startDate": "2027-06-14",
+      "endDate": "2027-06-19",
+      "podcasts": "24:01-06",
+      "days": [
+        {
+          "week": 24,
+          "date": "2027-06-14",
+          "day": "Mon",
+          "passage": "Jeremiah 23:1-6",
+          "redemptiveFocus": "The Righteous Branch of David & The Lord Our Righteousness",
+          "kidsLine": "Jesus is our Righteous King named: The Lord Is Our Righteousness!",
+          "podcast": "24:01"
+        },
+        {
+          "week": 24,
+          "date": "2027-06-15",
+          "day": "Tue",
+          "passage": "Jeremiah 29:1-14",
+          "redemptiveFocus": "Letter to Exiles: Plans to Give You a Hope & Future",
+          "kidsLine": "Seek the peace of the city and pray, for God has good plans for you.",
+          "podcast": "24:02"
+        },
+        {
+          "week": 24,
+          "date": "2027-06-16",
+          "day": "Wed",
+          "passage": "Jeremiah 31:31-37",
+          "redemptiveFocus": "The New Covenant: Law Written on the Heart",
+          "kidsLine": "I will write my law on their hearts and remember their sins no more!",
+          "podcast": "24:03"
+        },
+        {
+          "week": 24,
+          "date": "2027-06-17",
+          "day": "Thu",
+          "passage": "Jeremiah 32:36-44",
+          "redemptiveFocus": "Buying a Field as Sign of Future Restoration",
+          "kidsLine": "God promises to bring His people back home and give them one heart.",
+          "podcast": "24:04"
+        },
+        {
+          "week": 24,
+          "date": "2027-06-18",
+          "day": "Fri",
+          "passage": "Jeremiah 33:14-22",
+          "redemptiveFocus": "Covenant with David & Levites Unbroken",
+          "kidsLine": "God's promises to King David stand as firm as day and night.",
+          "podcast": "24:05"
+        },
+        {
+          "week": 24,
+          "date": "2027-06-19",
+          "day": "Sat",
+          "passage": "Psalm 130:1-8",
+          "redemptiveFocus": "Saturday Praise: Out of the Depths I Cry to You",
+          "kidsLine": "With the Lord there is steadfast love and plentiful redemption!",
+          "podcast": "24:06"
+        }
+      ]
+    },
+    {
+      "week": 25,
+      "title": "Fall of Jerusalem & Exilic Sorrow",
+      "books": "2 Kings, Lamentations, & Psalms",
+      "startDate": "2027-06-21",
+      "endDate": "2027-06-26",
+      "podcasts": "25:01-06",
+      "days": [
+        {
+          "week": 25,
+          "date": "2027-06-21",
+          "day": "Mon",
+          "passage": "2 Kings 25:1-12",
+          "redemptiveFocus": "Babylon Destroys Jerusalem & Temple",
+          "kidsLine": "Jerusalem fell because of sin, but God preserved a remnant line.",
+          "podcast": "25:01"
+        },
+        {
+          "week": 25,
+          "date": "2027-06-22",
+          "day": "Tue",
+          "passage": "Lamentations 1:1-5; 3:19-26",
+          "redemptiveFocus": "Great Is Your Faithfulness in the Midst of Grief",
+          "kidsLine": "His mercies are new every morning; great is your faithfulness!",
+          "podcast": "25:02"
+        },
+        {
+          "week": 25,
+          "date": "2027-06-23",
+          "day": "Wed",
+          "passage": "Lamentations 3:31-40",
+          "redemptiveFocus": "The Lord Will Not Cast Off Forever",
+          "kidsLine": "Let us test and examine our ways and return to the Lord.",
+          "podcast": "25:03"
+        },
+        {
+          "week": 25,
+          "date": "2027-06-24",
+          "day": "Thu",
+          "passage": "Ezekiel 1:1-14, 26-28",
+          "redemptiveFocus": "Ezekiel's Vision of God's Throne in Babylon",
+          "kidsLine": "God's glorious throne travels with His exiles even in Babylon!",
+          "podcast": "25:04"
+        },
+        {
+          "week": 25,
+          "date": "2027-06-25",
+          "day": "Fri",
+          "passage": "Ezekiel 11:14-21",
+          "redemptiveFocus": "God a Sanctuary in Exile & Promise of New Spirit",
+          "kidsLine": "God will give His exiles a new spirit and remove their heart of stone.",
+          "podcast": "25:05"
+        },
+        {
+          "week": 25,
+          "date": "2027-06-26",
+          "day": "Sat",
+          "passage": "Psalm 137:1-9",
+          "redemptiveFocus": "Saturday Praise: By the Waters of Babylon We Wept",
+          "kidsLine": "We remember Zion and long for God's true heavenly home.",
+          "podcast": "25:06"
+        }
+      ]
+    },
+    {
+      "week": 26,
+      "title": "Ezekiel's Visions & New Heart Promise",
+      "books": "Ezekiel & Psalms",
+      "startDate": "2027-06-28",
+      "endDate": "2027-07-03",
+      "podcasts": "26:01-06",
+      "days": [
+        {
+          "week": 26,
+          "date": "2027-06-28",
+          "day": "Mon",
+          "passage": "Ezekiel 34:11-16, 23-24",
+          "redemptiveFocus": "The True Shepherd & Davidic Servant",
+          "kidsLine": "I myself will search for my sheep and send one Davidic Shepherd!",
+          "podcast": "26:01"
+        },
+        {
+          "week": 26,
+          "date": "2027-06-29",
+          "day": "Tue",
+          "passage": "Ezekiel 36:22-28",
+          "redemptiveFocus": "A New Heart & New Spirit Poured Out",
+          "kidsLine": "I will take away your heart of stone and give you a heart of flesh!",
+          "podcast": "26:02"
+        },
+        {
+          "week": 26,
+          "date": "2027-06-30",
+          "day": "Wed",
+          "passage": "Ezekiel 37:1-14",
+          "redemptiveFocus": "The Valley of Dry Bones Brought to Life",
+          "kidsLine": "God's Holy Spirit breathes life into dead bones!",
+          "podcast": "26:03"
+        },
+        {
+          "week": 26,
+          "date": "2027-07-01",
+          "day": "Thu",
+          "passage": "Ezekiel 37:15-28",
+          "redemptiveFocus": "Two Sticks United & Covenant of Peace",
+          "kidsLine": "God makes one united family under His everlasting covenant.",
+          "podcast": "26:04"
+        },
+        {
+          "week": 26,
+          "date": "2027-07-02",
+          "day": "Fri",
+          "passage": "Ezekiel 47:1-12",
+          "redemptiveFocus": "River of Life Flowing from the New Temple",
+          "kidsLine": "Water flows from God's sanctuary, giving life wherever it goes!",
+          "podcast": "26:05"
+        },
+        {
+          "week": 26,
+          "date": "2027-07-03",
+          "day": "Sat",
+          "passage": "Psalm 126:1-6",
+          "redemptiveFocus": "Saturday Praise: Those Who Sow in Tears Reap with Joy",
+          "kidsLine": "The Lord has done great things for us; we are glad!",
+          "podcast": "26:06"
+        }
+      ]
+    },
+    {
+      "week": 27,
+      "title": "Daniel's Faithfulness in Babylon",
+      "books": "Daniel & Psalms",
+      "startDate": "2027-07-05",
+      "endDate": "2027-07-10",
+      "podcasts": "27:01-06",
+      "days": [
+        {
+          "week": 27,
+          "date": "2027-07-05",
+          "day": "Mon",
+          "passage": "Daniel 1:1-17",
+          "redemptiveFocus": "Daniel & Friends Refuse Defilement",
+          "kidsLine": "Young Daniel decided in his heart to stay pure for God.",
+          "podcast": "27:01"
+        },
+        {
+          "week": 27,
+          "date": "2027-07-06",
+          "day": "Tue",
+          "passage": "Daniel 2:31-45",
+          "redemptiveFocus": "Nebuchadnezzar's Statue & Unshakable Stone Kingdom",
+          "kidsLine": "God's kingdom is a mountain stone that will crush all worldly empires!",
+          "podcast": "27:02"
+        },
+        {
+          "week": 27,
+          "date": "2027-07-07",
+          "day": "Wed",
+          "passage": "Daniel 3:13-28",
+          "redemptiveFocus": "Shadrach, Meshach, & Abednego in the Fiery Furnace",
+          "kidsLine": "God walked with them in the fire and delivered His servants!",
+          "podcast": "27:03"
+        },
+        {
+          "week": 27,
+          "date": "2027-07-08",
+          "day": "Thu",
+          "passage": "Daniel 6:10-23",
+          "redemptiveFocus": "Daniel in the Lions' Den & Angel Rescuer",
+          "kidsLine": "God shut the lions' mouths because Daniel trusted in Him.",
+          "podcast": "27:04"
+        },
+        {
+          "week": 27,
+          "date": "2027-07-09",
+          "day": "Fri",
+          "passage": "Daniel 7:9-14",
+          "redemptiveFocus": "Son of Man Coming on the Clouds to Ancient of Days",
+          "kidsLine": "Jesus is the glorious Son of Man who receives an eternal kingdom!",
+          "podcast": "27:05"
+        },
+        {
+          "week": 27,
+          "date": "2027-07-10",
+          "day": "Sat",
+          "passage": "Psalm 93:1-5",
+          "redemptiveFocus": "Saturday Praise: The Lord Reigns, Robed in Majesty!",
+          "kidsLine": "The Lord on high is mightier than the thundering sea waves!",
+          "podcast": "27:06"
+        }
+      ]
+    },
+    {
+      "week": 28,
+      "title": "Return from Exile & Rebuilding the Temple",
+      "books": "Ezra, Haggai, & Psalms",
+      "startDate": "2027-07-12",
+      "endDate": "2027-07-17",
+      "podcasts": "28:01-06",
+      "days": [
+        {
+          "week": 28,
+          "date": "2027-07-12",
+          "day": "Mon",
+          "passage": "Ezra 1:1-11",
+          "redemptiveFocus": "Cyrus Proclamation & Exiles Return to Jerusalem",
+          "kidsLine": "God moves the heart of kings to fulfill His prophetic word.",
+          "podcast": "28:01"
+        },
+        {
+          "week": 28,
+          "date": "2027-07-13",
+          "day": "Tue",
+          "passage": "Ezra 3:1-13",
+          "redemptiveFocus": "Altar Built & Temple Foundations Laid with Shouts & Tears",
+          "kidsLine": "They sang praise to God because His steadfast love endures forever!",
+          "podcast": "28:02"
+        },
+        {
+          "week": 28,
+          "date": "2027-07-14",
+          "day": "Wed",
+          "passage": "Haggai 1:1-12",
+          "redemptiveFocus": "Rebuild the House of the Lord",
+          "kidsLine": "Consider your ways: Put God's kingdom and house first!",
+          "podcast": "28:03"
+        },
+        {
+          "week": 28,
+          "date": "2027-07-15",
+          "day": "Thu",
+          "passage": "Haggai 2:1-9",
+          "redemptiveFocus": "Greater Latter Glory of the Temple Promised",
+          "kidsLine": "The glory of this second house will be greater than the first!",
+          "podcast": "28:04"
+        },
+        {
+          "week": 28,
+          "date": "2027-07-16",
+          "day": "Fri",
+          "passage": "Ezra 6:14-22",
+          "redemptiveFocus": "Temple Completed & Joyful Passover Kept",
+          "kidsLine": "God filled His returning exiles with great joy as they worshiped.",
+          "podcast": "28:05"
+        },
+        {
+          "week": 28,
+          "date": "2027-07-17",
+          "day": "Sat",
+          "passage": "Psalm 122:1-9",
+          "redemptiveFocus": "Saturday Praise: I Was Glad When They Said to Me",
+          "kidsLine": "I was glad when they said to me: Let us go to the house of the Lord!",
+          "podcast": "28:06"
+        }
+      ]
+    },
+    {
+      "week": 29,
+      "title": "Nehemiah Rebuilds Walls & Covenant Renewed",
+      "books": "Nehemiah, Malachi, & Psalms",
+      "startDate": "2027-07-19",
+      "endDate": "2027-07-24",
+      "podcasts": "29:01-06",
+      "days": [
+        {
+          "week": 29,
+          "date": "2027-07-19",
+          "day": "Mon",
+          "passage": "Nehemiah 1:1-11",
+          "redemptiveFocus": "Nehemiah's Prayer for Jerusalem's Broken Walls",
+          "kidsLine": "Nehemiah wept, fasted, and prayed for God's broken city.",
+          "podcast": "29:01"
+        },
+        {
+          "week": 29,
+          "date": "2027-07-20",
+          "day": "Tue",
+          "passage": "Nehemiah 2:1-8, 17-20",
+          "redemptiveFocus": "King Inspects & Wall Building Begins",
+          "kidsLine": "The God of heaven will make us prosper; let us rise up and build!",
+          "podcast": "29:02"
+        },
+        {
+          "week": 29,
+          "date": "2027-07-21",
+          "day": "Wed",
+          "passage": "Nehemiah 8:1-12",
+          "redemptiveFocus": "Ezra Reads Law to Assembly & Joy of the Lord",
+          "kidsLine": "The joy of the Lord is your strength!",
+          "podcast": "29:03"
+        },
+        {
+          "week": 29,
+          "date": "2027-07-22",
+          "day": "Thu",
+          "passage": "Nehemiah 9:6-21",
+          "redemptiveFocus": "National Confession of God's Covenant Faithfulness",
+          "kidsLine": "You are a forgiving God, gracious and merciful, slow to anger.",
+          "podcast": "29:04"
+        },
+        {
+          "week": 29,
+          "date": "2027-07-23",
+          "day": "Fri",
+          "passage": "Malachi 1:6-11; 3:1-4",
+          "redemptiveFocus": "Malachi Warns & Messenger of the Covenant Foretold",
+          "kidsLine": "God will send His messenger to prepare the way for the Lord!",
+          "podcast": "29:05"
+        },
+        {
+          "week": 29,
+          "date": "2027-07-24",
+          "day": "Sat",
+          "passage": "Psalm 147:1-11",
+          "redemptiveFocus": "Saturday Praise: The Lord Builds Up Jerusalem",
+          "kidsLine": "The Lord gathers the outcasts and heals the brokenhearted!",
+          "podcast": "29:06"
+        }
+      ]
+    },
+    {
+      "week": 30,
+      "title": "Job & Sovereignty in Suffering",
+      "books": "Job & Psalms",
+      "startDate": "2027-07-26",
+      "endDate": "2027-07-31",
+      "podcasts": "30:01-06",
+      "days": [
+        {
+          "week": 30,
+          "date": "2027-07-26",
+          "day": "Mon",
+          "passage": "Job 1:1-22",
+          "redemptiveFocus": "Job's Faith Tested & The Lord Gives and Takes",
+          "kidsLine": "The Lord gave and the Lord has taken away; blessed be the name of the Lord!",
+          "podcast": "30:01"
+        },
+        {
+          "week": 30,
+          "date": "2027-07-27",
+          "day": "Tue",
+          "passage": "Job 19:23-27",
+          "redemptiveFocus": "I Know That My Redeemer Lives!",
+          "kidsLine": "I know that my Redeemer lives, and at last He will stand upon the earth!",
+          "podcast": "30:02"
+        },
+        {
+          "week": 30,
+          "date": "2027-07-28",
+          "day": "Wed",
+          "passage": "Job 38:1-18",
+          "redemptiveFocus": "God Answers Job out of the Whirlwind",
+          "kidsLine": "Where were you when I laid the foundations of the earth?",
+          "podcast": "30:03"
+        },
+        {
+          "week": 30,
+          "date": "2027-07-29",
+          "day": "Thu",
+          "passage": "Job 42:1-10",
+          "redemptiveFocus": "Job's Repentance & Double Restoration",
+          "kidsLine": "I know that you can do all things, and no purpose of yours can be thwarted!",
+          "podcast": "30:04"
+        },
+        {
+          "week": 30,
+          "date": "2027-07-30",
+          "day": "Fri",
+          "passage": "Proverbs 1:1-9; 3:1-8",
+          "redemptiveFocus": "Fear of the Lord Is Beginning of Knowledge",
+          "kidsLine": "Trust in the Lord with all your heart and lean not on your own understanding.",
+          "podcast": "30:05"
+        },
+        {
+          "week": 30,
+          "date": "2027-07-31",
+          "day": "Sat",
+          "passage": "Psalm 145:1-13",
+          "redemptiveFocus": "Saturday Praise: Great Is the Lord & Greatly to Be Praised",
+          "kidsLine": "One generation shall commend your works to another generation!",
+          "podcast": "30:06"
+        }
+      ]
+    },
+    {
+      "week": 31,
+      "title": "Proverbs, Ecclesiastes, & Wisdom of God",
+      "books": "Proverbs, Ecclesiastes, & Psalms",
+      "startDate": "2027-08-02",
+      "endDate": "2027-08-07",
+      "podcasts": "31:01-06",
+      "days": [
+        {
+          "week": 31,
+          "date": "2027-08-02",
+          "day": "Mon",
+          "passage": "Proverbs 8:22-36",
+          "redemptiveFocus": "Wisdom Present at Creation",
+          "kidsLine": "Whoever finds God's wisdom finds true life and obtains favor from the Lord.",
+          "podcast": "31:01"
+        },
+        {
+          "week": 31,
+          "date": "2027-08-03",
+          "day": "Tue",
+          "passage": "Proverbs 9:1-10",
+          "redemptiveFocus": "Wisdom's Feast & Fear of the Lord",
+          "kidsLine": "Wisdom has built her house and invites all to come and live.",
+          "podcast": "31:02"
+        },
+        {
+          "week": 31,
+          "date": "2027-08-04",
+          "day": "Wed",
+          "passage": "Ecclesiastes 3:1-15",
+          "redemptiveFocus": "A Time for Everything Under Heaven",
+          "kidsLine": "God has made everything beautiful in its time and put eternity in our hearts.",
+          "podcast": "31:03"
+        },
+        {
+          "week": 31,
+          "date": "2027-08-05",
+          "day": "Thu",
+          "passage": "Ecclesiastes 12:1-14",
+          "redemptiveFocus": "Remember Your Creator in Youth & Conclusion",
+          "kidsLine": "Fear God and keep His commandments, for this is the whole duty of man.",
+          "podcast": "31:04"
+        },
+        {
+          "week": 31,
+          "date": "2027-08-06",
+          "day": "Fri",
+          "passage": "Song of Solomon 2:8-14; 8:6-7",
+          "redemptiveFocus": "Love Strong as Death",
+          "kidsLine": "Love is strong as death; many waters cannot quench love!",
+          "podcast": "31:05"
+        },
+        {
+          "week": 31,
+          "date": "2027-08-07",
+          "day": "Sat",
+          "passage": "Psalm 111:1-10",
+          "redemptiveFocus": "Saturday Praise: Holy & Awesome Is His Name!",
+          "kidsLine": "The fear of the Lord is the beginning of wisdom; His praise endures forever!",
+          "podcast": "31:06"
+        }
+      ]
+    },
+    {
+      "week": 32,
+      "title": "Messianic Expectations in the Prophets",
+      "books": "Micah, Zechariah, & Psalms",
+      "startDate": "2027-08-09",
+      "endDate": "2027-08-14",
+      "podcasts": "32:01-06",
+      "days": [
+        {
+          "week": 32,
+          "date": "2027-08-09",
+          "day": "Mon",
+          "passage": "Micah 5:2-5",
+          "redemptiveFocus": "Ruler Born in Bethlehem Ephrathah",
+          "kidsLine": "Out of little Bethlehem will come the Eternal Ruler of Israel!",
+          "podcast": "32:01"
+        },
+        {
+          "week": 32,
+          "date": "2027-08-10",
+          "day": "Tue",
+          "passage": "Micah 6:6-8",
+          "redemptiveFocus": "Do Justice, Love Kindness, Walk Humbly",
+          "kidsLine": "What does the Lord require? To do justice, love mercy, and walk humbly!",
+          "podcast": "32:02"
+        },
+        {
+          "week": 32,
+          "date": "2027-08-11",
+          "day": "Wed",
+          "passage": "Zechariah 9:9-12",
+          "redemptiveFocus": "Behold Your King Comes Riding on a Donkey",
+          "kidsLine": "Shout aloud, O daughter of Zion! Your King comes humble on a donkey!",
+          "podcast": "32:03"
+        },
+        {
+          "week": 32,
+          "date": "2027-08-12",
+          "day": "Thu",
+          "passage": "Zechariah 12:10; 13:1",
+          "redemptiveFocus": "Looking on Him Whom They Pierced & Cleansing Fountain",
+          "kidsLine": "A fountain shall be opened for sin and uncleanness!",
+          "podcast": "32:04"
+        },
+        {
+          "week": 32,
+          "date": "2027-08-13",
+          "day": "Fri",
+          "passage": "Malachi 4:1-6",
+          "redemptiveFocus": "Sun of Righteousness & Elijah the Prophet",
+          "kidsLine": "The Sun of Righteousness will rise with healing in His wings!",
+          "podcast": "32:05"
+        },
+        {
+          "week": 32,
+          "date": "2027-08-14",
+          "day": "Sat",
+          "passage": "Psalm 110:1-7",
+          "redemptiveFocus": "Saturday Praise: The Lord Said to My Lord",
+          "kidsLine": "Jesus is King and Priest forever after the order of Melchizedek!",
+          "podcast": "32:06"
+        }
+      ]
+    },
+    {
+      "week": 33,
+      "title": "Esther & God's Unseen Providence",
+      "books": "Esther & Psalms",
+      "startDate": "2027-08-16",
+      "endDate": "2027-08-21",
+      "podcasts": "33:01-06",
+      "days": [
+        {
+          "week": 33,
+          "date": "2027-08-16",
+          "day": "Mon",
+          "passage": "Esther 2:5-17",
+          "redemptiveFocus": "Esther Chosen Queen in Persia",
+          "kidsLine": "God quietly places Esther in the palace for a grand purpose.",
+          "podcast": "33:01"
+        },
+        {
+          "week": 33,
+          "date": "2027-08-17",
+          "day": "Tue",
+          "passage": "Esther 4:1-17",
+          "redemptiveFocus": "For Such a Time as This",
+          "kidsLine": "Who knows whether you have come to the kingdom for such a time as this?",
+          "podcast": "33:02"
+        },
+        {
+          "week": 33,
+          "date": "2027-08-18",
+          "day": "Wed",
+          "passage": "Esther 5:1-8; 7:1-10",
+          "redemptiveFocus": "Esther Intercedes & Haman Defeated",
+          "kidsLine": "God turns the enemy's evil traps into rescue for His people!",
+          "podcast": "33:03"
+        },
+        {
+          "week": 33,
+          "date": "2027-08-19",
+          "day": "Thu",
+          "passage": "Esther 9:20-32",
+          "redemptiveFocus": "Feast of Purim Established with Joy",
+          "kidsLine": "God's deliverance brings sorrow turned into joy and feasting.",
+          "podcast": "33:04"
+        },
+        {
+          "week": 33,
+          "date": "2027-08-20",
+          "day": "Fri",
+          "passage": "Joel 2:28-32",
+          "redemptiveFocus": "Pouring Out the Holy Spirit Foretold",
+          "kidsLine": "I will pour out my Spirit on all flesh, and whoever calls on the Lord is saved!",
+          "podcast": "33:05"
+        },
+        {
+          "week": 33,
+          "date": "2027-08-21",
+          "day": "Sat",
+          "passage": "Psalm 124:1-8",
+          "redemptiveFocus": "Saturday Praise: If the Lord Had Not Been on Our Side",
+          "kidsLine": "Our help is in the name of the Lord, who made heaven and earth!",
+          "podcast": "33:06"
+        }
+      ]
+    },
+    {
+      "week": 34,
+      "title": "OT Redemptive Summary & Waiting for Christ",
+      "books": "Genesis, 2 Samuel, Isaiah, & Psalms",
+      "startDate": "2027-08-23",
+      "endDate": "2027-08-28",
+      "podcasts": "34:01-06",
+      "days": [
+        {
+          "week": 34,
+          "date": "2027-08-23",
+          "day": "Mon",
+          "passage": "Genesis 3:15; 12:1-3",
+          "redemptiveFocus": "Review: Seed Promise to Adam & Abraham",
+          "kidsLine": "God promised a Savior through Abraham to bless all nations!",
+          "podcast": "34:01"
+        },
+        {
+          "week": 34,
+          "date": "2027-08-24",
+          "day": "Tue",
+          "passage": "Exodus 19:1-6; 20:1-17",
+          "redemptiveFocus": "Review: Sinai Law & Need for True Obedience",
+          "kidsLine": "God's holy law shows that we need a Savior to fulfill it for us.",
+          "podcast": "34:02"
+        },
+        {
+          "week": 34,
+          "date": "2027-08-25",
+          "day": "Wed",
+          "passage": "2 Samuel 7:11-16; Psalm 2",
+          "redemptiveFocus": "Review: Davidic Royal Throne Promise",
+          "kidsLine": "God promised David an everlasting King who will reign forever.",
+          "podcast": "34:03"
+        },
+        {
+          "week": 34,
+          "date": "2027-08-26",
+          "day": "Thu",
+          "passage": "Isaiah 53:1-12; Jer 31:31-34",
+          "redemptiveFocus": "Review: Suffering Servant & New Covenant",
+          "kidsLine": "Jesus came to suffer for our sins and give us a new heart!",
+          "podcast": "34:04"
+        },
+        {
+          "week": 34,
+          "date": "2027-08-27",
+          "day": "Fri",
+          "passage": "Malachi 3:1-4; 4:5-6",
+          "redemptiveFocus": "Review: 400 Years of Silence & Waiting for Light",
+          "kidsLine": "The Old Testament ends waiting for John the Baptist and Jesus.",
+          "podcast": "34:05"
+        },
+        {
+          "week": 34,
+          "date": "2027-08-28",
+          "day": "Sat",
+          "passage": "Psalm 1:1-6; 2:1-12",
+          "redemptiveFocus": "Saturday Praise: Bowing Before the Anointed King",
+          "kidsLine": "Blessed are all who take refuge in God's anointed Son!",
+          "podcast": "34:06"
+        }
+      ],
+      "note": "Note the review nature of this week."
+    },
+    {
+      "week": 35,
+      "title": "The King Arrives: Birth, Baptism, & Anointing",
+      "books": "Matthew & Psalms",
+      "startDate": "2027-08-30",
+      "endDate": "2027-09-04",
+      "podcasts": "35:01-06",
+      "days": [
+        {
+          "week": 35,
+          "date": "2027-08-30",
+          "day": "Mon",
+          "passage": "Matthew 1:1, 18-25",
+          "redemptiveFocus": "Genealogy & Birth of Jesus Immanuel",
+          "kidsLine": "Jesus is born to save His people from their sins!",
+          "podcast": "35:01"
+        },
+        {
+          "week": 35,
+          "date": "2027-08-31",
+          "day": "Tue",
+          "passage": "Matthew 2:1-12",
+          "redemptiveFocus": "Wise Men Worship the Born King of the Jews",
+          "kidsLine": "Foreign magi bow down and bring treasures to King Jesus.",
+          "podcast": "35:02"
+        },
+        {
+          "week": 35,
+          "date": "2027-09-01",
+          "day": "Wed",
+          "passage": "Matthew 3:1-17",
+          "redemptiveFocus": "Baptism of Jesus & Anointing by the Spirit",
+          "kidsLine": "Jesus is God's beloved Son in whom He is well pleased!",
+          "podcast": "35:03"
+        },
+        {
+          "week": 35,
+          "date": "2027-09-02",
+          "day": "Thu",
+          "passage": "Matthew 4:1-11",
+          "redemptiveFocus": "Wilderness Temptation: The True Israel Triumphs",
+          "kidsLine": "Jesus resisted Satan's temptations using God's holy word!",
+          "podcast": "35:04"
+        },
+        {
+          "week": 35,
+          "date": "2027-09-03",
+          "day": "Fri",
+          "passage": "Matthew 4:12-25",
+          "redemptiveFocus": "Beginning Ministry: Light in Galilee & Fishermen Called",
+          "kidsLine": "Repent, for the kingdom of heaven is at hand; follow Jesus!",
+          "podcast": "35:05"
+        },
+        {
+          "week": 35,
+          "date": "2027-09-04",
+          "day": "Sat",
+          "passage": "Psalm 2:1-12",
+          "redemptiveFocus": "Saturday Praise: Kiss the Son & Take Refuge in Him",
+          "kidsLine": "We bow down and worship Jesus, God's enthroned King!",
+          "podcast": "35:06"
+        }
+      ]
+    },
+    {
+      "week": 36,
+      "title": "Sermon on the Mount & Kingdom Law",
+      "books": "Matthew & Psalms",
+      "startDate": "2027-09-06",
+      "endDate": "2027-09-11",
+      "podcasts": "36:01-06",
+      "days": [
+        {
+          "week": 36,
+          "date": "2027-09-06",
+          "day": "Mon",
+          "passage": "Matthew 5:1-16",
+          "redemptiveFocus": "The Beatitudes & Salt and Light",
+          "kidsLine": "Jesus calls His followers blessed salt and light in the world.",
+          "podcast": "36:01"
+        },
+        {
+          "week": 36,
+          "date": "2027-09-07",
+          "day": "Tue",
+          "passage": "Matthew 5:17-26, 43-48",
+          "redemptiveFocus": "Christ Fulfills the Law & Love Your Enemies",
+          "kidsLine": "Jesus fulfilled God's law perfectly and teaches us to love everyone.",
+          "podcast": "36:02"
+        },
+        {
+          "week": 36,
+          "date": "2027-09-08",
+          "day": "Wed",
+          "passage": "Matthew 6:1-15",
+          "redemptiveFocus": "The Lord's Prayer & Secret Piety",
+          "kidsLine": "Our Father in heaven, hallowed be your name; your kingdom come!",
+          "podcast": "36:03"
+        },
+        {
+          "week": 36,
+          "date": "2027-09-09",
+          "day": "Thu",
+          "passage": "Matthew 6:19-34",
+          "redemptiveFocus": "Do Not Worry: Seek First His Kingdom",
+          "kidsLine": "Do not worry about tomorrow; seek first God's kingdom and righteousness!",
+          "podcast": "36:04"
+        },
+        {
+          "week": 36,
+          "date": "2027-09-10",
+          "day": "Fri",
+          "passage": "Matthew 7:13-29",
+          "redemptiveFocus": "Build Your House upon the Rock",
+          "kidsLine": "Wise families hear Jesus's words and build their lives on the Rock!",
+          "podcast": "36:05"
+        },
+        {
+          "week": 36,
+          "date": "2027-09-11",
+          "day": "Sat",
+          "passage": "Psalm 19:7-14",
+          "redemptiveFocus": "Saturday Praise: The Words of My Mouth & Meditation",
+          "kidsLine": "May the words of my mouth be acceptable to you, my Rock and Redeemer!",
+          "podcast": "36:06"
+        }
+      ]
+    },
+    {
+      "week": 37,
+      "title": "Miracles, Authority, & Parables of Kingdom",
+      "books": "Matthew & Psalms",
+      "startDate": "2027-09-13",
+      "endDate": "2027-09-18",
+      "podcasts": "37:01-06",
+      "days": [
+        {
+          "week": 37,
+          "date": "2027-09-13",
+          "day": "Mon",
+          "passage": "Matthew 8:1-17",
+          "redemptiveFocus": "Healing the Leper, Centurion's Servant, & Sick",
+          "kidsLine": "Jesus took our illnesses and bore our diseases with healing power!",
+          "podcast": "37:01"
+        },
+        {
+          "week": 37,
+          "date": "2027-09-14",
+          "day": "Tue",
+          "passage": "Matthew 8:23-27; 9:1-8",
+          "redemptiveFocus": "Stilling the Storm & Forgiving Sins",
+          "kidsLine": "Even wind and waves obey Him, and He has power to forgive sins!",
+          "podcast": "37:02"
+        },
+        {
+          "week": 37,
+          "date": "2027-09-15",
+          "day": "Wed",
+          "passage": "Matthew 11:25-30",
+          "redemptiveFocus": "Come to Me All Who Labor & Rest Your Souls",
+          "kidsLine": "Come to me all who are weary, and I will give you rest!",
+          "podcast": "37:03"
+        },
+        {
+          "week": 37,
+          "date": "2027-09-16",
+          "day": "Thu",
+          "passage": "Matthew 13:1-23",
+          "redemptiveFocus": "Parable of the Sower & Four Soils",
+          "kidsLine": "Good soil receives God's word with joy and produces good fruit.",
+          "podcast": "37:04"
+        },
+        {
+          "week": 37,
+          "date": "2027-09-17",
+          "day": "Fri",
+          "passage": "Matthew 13:44-52",
+          "redemptiveFocus": "Hidden Treasure & Pearl of Great Price",
+          "kidsLine": "God's kingdom is worth more than everything else in the world!",
+          "podcast": "37:05"
+        },
+        {
+          "week": 37,
+          "date": "2027-09-18",
+          "day": "Sat",
+          "passage": "Psalm 107:23-32",
+          "redemptiveFocus": "Saturday Praise: He Stilled the Storm to a Whisper",
+          "kidsLine": "They cried to the Lord in trouble, and He stilled the waves!",
+          "podcast": "37:06"
+        }
+      ]
+    },
+    {
+      "week": 38,
+      "title": "Confession of Christ & Transfiguration",
+      "books": "Matthew, Mark, & Psalms",
+      "startDate": "2027-09-20",
+      "endDate": "2027-09-25",
+      "podcasts": "38:01-06",
+      "days": [
+        {
+          "week": 38,
+          "date": "2027-09-20",
+          "day": "Mon",
+          "passage": "Matthew 16:13-23",
+          "redemptiveFocus": "Peter's Confession: You Are the Christ",
+          "kidsLine": "You are the Christ, the Son of the living God!",
+          "podcast": "38:01"
+        },
+        {
+          "week": 38,
+          "date": "2027-09-21",
+          "day": "Tue",
+          "passage": "Matthew 17:1-13",
+          "redemptiveFocus": "The Transfiguration on the Holy Mountain",
+          "kidsLine": "This is my beloved Son with whom I am well pleased; listen to Him!",
+          "podcast": "38:02"
+        },
+        {
+          "week": 38,
+          "date": "2027-09-22",
+          "day": "Wed",
+          "passage": "Matthew 18:1-14",
+          "redemptiveFocus": "Greatest in the Kingdom & Parable of Lost Sheep",
+          "kidsLine": "Whoever humbles himself like a little child is greatest in heaven.",
+          "podcast": "38:03"
+        },
+        {
+          "week": 38,
+          "date": "2027-09-23",
+          "day": "Thu",
+          "passage": "Matthew 18:21-35",
+          "redemptiveFocus": "Parable of the Unforgiving Servant",
+          "kidsLine": "Forgive others from your heart, just as God forgave you!",
+          "podcast": "38:04"
+        },
+        {
+          "week": 38,
+          "date": "2027-09-24",
+          "day": "Fri",
+          "passage": "Mark 10:13-16, 35-45",
+          "redemptiveFocus": "Jesus Blesses Children & Ransom for Many",
+          "kidsLine": "The Son of Man came to serve and give His life as a ransom for many.",
+          "podcast": "38:05"
+        },
+        {
+          "week": 38,
+          "date": "2027-09-25",
+          "day": "Sat",
+          "passage": "Psalm 23:1-6",
+          "redemptiveFocus": "Saturday Praise: The Lord Is My Shepherd",
+          "kidsLine": "The Lord is my Shepherd; I shall not want!",
+          "podcast": "38:06"
+        }
+      ]
+    },
+    {
+      "week": 39,
+      "title": "Royal Entry & Olivet Discourse",
+      "books": "Matthew & Psalms",
+      "startDate": "2027-09-27",
+      "endDate": "2027-10-02",
+      "podcasts": "39:01-06",
+      "days": [
+        {
+          "week": 39,
+          "date": "2027-09-27",
+          "day": "Mon",
+          "passage": "Matthew 21:1-17",
+          "redemptiveFocus": "Triumphal Entry into Jerusalem & Temple Cleansed",
+          "kidsLine": "Hosanna to the Son of David! Blessed is He who comes in the Lord's name!",
+          "podcast": "39:01"
+        },
+        {
+          "week": 39,
+          "date": "2027-09-28",
+          "day": "Tue",
+          "passage": "Matthew 22:34-40",
+          "redemptiveFocus": "The Great Commandments: Love God & Neighbor",
+          "kidsLine": "Love the Lord with all your heart and love your neighbor as yourself.",
+          "podcast": "39:02"
+        },
+        {
+          "week": 39,
+          "date": "2027-09-29",
+          "day": "Wed",
+          "passage": "Matthew 23:1-12, 25-28",
+          "redemptiveFocus": "Woes to Hypocrites & Humility Exalted",
+          "kidsLine": "Whoever exalts himself will be humbled, and whoever humbles himself exalted.",
+          "podcast": "39:03"
+        },
+        {
+          "week": 39,
+          "date": "2027-09-30",
+          "day": "Thu",
+          "passage": "Matthew 24:32-44",
+          "redemptiveFocus": "Watchful Waiting for the Return of Christ",
+          "kidsLine": "The Son of Man is coming at an hour you do not expect!",
+          "podcast": "39:04"
+        },
+        {
+          "week": 39,
+          "date": "2027-10-01",
+          "day": "Fri",
+          "passage": "Matthew 25:31-46",
+          "redemptiveFocus": "The Sheep & Goats at Final Judgment",
+          "kidsLine": "Whatever you did for the least of these my brothers, you did for me.",
+          "podcast": "39:05"
+        },
+        {
+          "week": 39,
+          "date": "2027-10-02",
+          "day": "Sat",
+          "passage": "Psalm 118:19-29",
+          "redemptiveFocus": "Saturday Praise: The Stone Builders Rejected Is the Corner Stone",
+          "kidsLine": "This is the day the Lord has made; let us rejoice and be glad in it!",
+          "podcast": "39:06"
+        }
+      ]
+    },
+    {
+      "week": 40,
+      "title": "Upper Room, Covenant Supper, & True Vine",
+      "books": "John & Psalms",
+      "startDate": "2027-10-04",
+      "endDate": "2027-10-09",
+      "podcasts": "40:01-06",
+      "days": [
+        {
+          "week": 40,
+          "date": "2027-10-04",
+          "day": "Mon",
+          "passage": "John 13:1-17",
+          "redemptiveFocus": "Jesus Washes Disciples' Feet: Servant Love",
+          "kidsLine": "Jesus washed His disciples' feet, giving us an example of humble love.",
+          "podcast": "40:01"
+        },
+        {
+          "week": 40,
+          "date": "2027-10-05",
+          "day": "Tue",
+          "passage": "John 14:1-14",
+          "redemptiveFocus": "I Am the Way, Truth, & Life",
+          "kidsLine": "I am the Way, the Truth, and the Life; no one comes to the Father except through me!",
+          "podcast": "40:02"
+        },
+        {
+          "week": 40,
+          "date": "2027-10-06",
+          "day": "Wed",
+          "passage": "John 14:15-27",
+          "redemptiveFocus": "Promise of the Holy Spirit Counselor",
+          "kidsLine": "The Holy Spirit will abide with you and teach you all truth.",
+          "podcast": "40:03"
+        },
+        {
+          "week": 40,
+          "date": "2027-10-07",
+          "day": "Thu",
+          "passage": "John 15:1-11",
+          "redemptiveFocus": "I Am the True Vine & Abide in My Love",
+          "kidsLine": "Abide in me and I in you; apart from me you can do nothing!",
+          "podcast": "40:04"
+        },
+        {
+          "week": 40,
+          "date": "2027-10-08",
+          "day": "Fri",
+          "passage": "John 17:1-12, 20-24",
+          "redemptiveFocus": "High Priestly Prayer for Church Unity",
+          "kidsLine": "Father, keep them in your name that they may be one as we are one.",
+          "podcast": "40:05"
+        },
+        {
+          "week": 40,
+          "date": "2027-10-09",
+          "day": "Sat",
+          "passage": "Psalm 116:1-14",
+          "redemptiveFocus": "Saturday Praise: What Shall I Render to the Lord?",
+          "kidsLine": "I will lift up the cup of salvation and call on the name of the Lord!",
+          "podcast": "40:06"
+        }
+      ]
+    },
+    {
+      "week": 41,
+      "title": "Gethsemane, Trial, Cross, & Burial",
+      "books": "Matthew, Luke, John, & Psalms",
+      "startDate": "2027-10-11",
+      "endDate": "2027-10-16",
+      "podcasts": "41:01-06",
+      "days": [
+        {
+          "week": 41,
+          "date": "2027-10-11",
+          "day": "Mon",
+          "passage": "Matthew 26:36-46",
+          "redemptiveFocus": "Agony in Gethsemane: Not My Will But Yours",
+          "kidsLine": "Not as I will, but as you will, Father!",
+          "podcast": "41:01"
+        },
+        {
+          "week": 41,
+          "date": "2027-10-12",
+          "day": "Tue",
+          "passage": "Luke 22:54-62; John 18:28-40",
+          "redemptiveFocus": "Peter's Denial & Jesus Before Pilate",
+          "kidsLine": "Jesus stood silent before accusers to bear our trial.",
+          "podcast": "41:02"
+        },
+        {
+          "week": 41,
+          "date": "2027-10-13",
+          "day": "Wed",
+          "passage": "John 19:16-30",
+          "redemptiveFocus": "Crucifixion on Golgotha: It Is Finished!",
+          "kidsLine": "Jesus cried out 'It is finished!' and gave up His spirit for us.",
+          "podcast": "41:03"
+        },
+        {
+          "week": 41,
+          "date": "2027-10-14",
+          "day": "Thu",
+          "passage": "Luke 23:39-49",
+          "redemptiveFocus": "The Repentant Thief & Sun Darkened",
+          "kidsLine": "Today you will be with me in Paradise!",
+          "podcast": "41:04"
+        },
+        {
+          "week": 41,
+          "date": "2027-10-15",
+          "day": "Fri",
+          "passage": "Matthew 27:57-66",
+          "redemptiveFocus": "Burial of Jesus in Joseph's Tomb & Guarded",
+          "kidsLine": "Jesus was laid in a stone tomb, bearing the full penalty of death.",
+          "podcast": "41:05"
+        },
+        {
+          "week": 41,
+          "date": "2027-10-16",
+          "day": "Sat",
+          "passage": "Psalm 22:1-11, 22-31",
+          "redemptiveFocus": "Saturday Praise: My God, My God, Why Have You Forsaken Me?",
+          "kidsLine": "All the ends of the earth shall remember and turn to the Lord!",
+          "podcast": "41:06"
+        }
+      ]
+    },
+    {
+      "week": 42,
+      "title": "Resurrection Glory & Emmaus Revelation",
+      "books": "Luke, John, Matthew, & Psalms",
+      "startDate": "2027-10-18",
+      "endDate": "2027-10-23",
+      "podcasts": "42:01-06",
+      "days": [
+        {
+          "week": 42,
+          "date": "2027-10-18",
+          "day": "Mon",
+          "passage": "Matthew 28:1-10",
+          "redemptiveFocus": "The Empty Tomb & Angel Proclamation",
+          "kidsLine": "He is not here; He has risen, just as He said!",
+          "podcast": "42:01"
+        },
+        {
+          "week": 42,
+          "date": "2027-10-19",
+          "day": "Tue",
+          "passage": "Luke 24:13-35",
+          "redemptiveFocus": "The Emmaus Road: OT Scriptures Fulfilled in Christ",
+          "kidsLine": "Beginning with Moses and Prophets, He explained all Scriptures about Himself!",
+          "podcast": "42:02"
+        },
+        {
+          "week": 42,
+          "date": "2027-10-20",
+          "day": "Wed",
+          "passage": "John 20:11-18, 24-29",
+          "redemptiveFocus": "Appearing to Mary & Thomas: My Lord & My God",
+          "kidsLine": "Blessed are those who have not seen and yet have believed!",
+          "podcast": "42:03"
+        },
+        {
+          "week": 42,
+          "date": "2027-10-21",
+          "day": "Thu",
+          "passage": "John 21:15-19",
+          "redemptiveFocus": "Jesus Restores Peter: Feed My Lambs",
+          "kidsLine": "Jesus forgives Peter and calls him to shepherd His sheep.",
+          "podcast": "42:04"
+        },
+        {
+          "week": 42,
+          "date": "2027-10-22",
+          "day": "Fri",
+          "passage": "Matthew 28:16-20",
+          "redemptiveFocus": "The Great Commission: Make Disciples of All Nations",
+          "kidsLine": "All authority is given to me; go make disciples of all nations!",
+          "podcast": "42:05"
+        },
+        {
+          "week": 42,
+          "date": "2027-10-23",
+          "day": "Sat",
+          "passage": "Psalm 16:1-11",
+          "redemptiveFocus": "Saturday Praise: You Will Not Abandon My Soul to Sheol",
+          "kidsLine": "In your presence is fullness of joy; at your right hand are pleasures forever!",
+          "podcast": "42:06"
+        }
+      ]
+    },
+    {
+      "week": 43,
+      "title": "John's Prologue & New Birth in Christ",
+      "books": "John & Psalms",
+      "startDate": "2027-10-25",
+      "endDate": "2027-10-30",
+      "podcasts": "43:01-06",
+      "days": [
+        {
+          "week": 43,
+          "date": "2027-10-25",
+          "day": "Mon",
+          "passage": "John 1:1-14",
+          "redemptiveFocus": "The Word Became Flesh & Dwelt Among Us",
+          "kidsLine": "In the beginning was the Word, and the Word became flesh and dwelt among us!",
+          "podcast": "43:01"
+        },
+        {
+          "week": 43,
+          "date": "2027-10-26",
+          "day": "Tue",
+          "passage": "John 1:15-29",
+          "redemptiveFocus": "John the Baptist: Behold the Lamb of God!",
+          "kidsLine": "Behold the Lamb of God who takes away the sin of the world!",
+          "podcast": "43:02"
+        },
+        {
+          "week": 43,
+          "date": "2027-10-27",
+          "day": "Wed",
+          "passage": "John 3:1-16",
+          "redemptiveFocus": "You Must Be Born Again & God So Loved the World",
+          "kidsLine": "God so loved the world that He gave His only Son!",
+          "podcast": "43:03"
+        },
+        {
+          "week": 43,
+          "date": "2027-10-28",
+          "day": "Thu",
+          "passage": "John 4:7-26",
+          "redemptiveFocus": "Woman at the Well & Worship in Spirit and Truth",
+          "kidsLine": "Whoever drinks the water Jesus gives will never thirst again!",
+          "podcast": "43:04"
+        },
+        {
+          "week": 43,
+          "date": "2027-10-29",
+          "day": "Fri",
+          "passage": "John 6:35-51",
+          "redemptiveFocus": "I Am the Bread of Life Came Down from Heaven",
+          "kidsLine": "Jesus is the living Bread who gives eternal life to the world.",
+          "podcast": "43:05"
+        },
+        {
+          "week": 43,
+          "date": "2027-10-30",
+          "day": "Sat",
+          "passage": "Psalm 34:1-10",
+          "redemptiveFocus": "Saturday Praise: Taste & See That the Lord Is Good!",
+          "kidsLine": "Oh, taste and see that the Lord is good; blessed is the man who trusts Him!",
+          "podcast": "43:06"
+        }
+      ]
+    },
+    {
+      "week": 44,
+      "title": "Ascension, Pentecost, & Early Church",
+      "books": "Acts & Psalms",
+      "startDate": "2027-11-01",
+      "endDate": "2027-11-06",
+      "podcasts": "44:01-06",
+      "days": [
+        {
+          "week": 44,
+          "date": "2027-11-01",
+          "day": "Mon",
+          "passage": "Acts 1:1-11",
+          "redemptiveFocus": "Ascension of Christ & Promise of Holy Spirit",
+          "kidsLine": "You will receive power when the Holy Spirit comes upon you as witnesses!",
+          "podcast": "44:01"
+        },
+        {
+          "week": 44,
+          "date": "2027-11-02",
+          "day": "Tue",
+          "passage": "Acts 2:1-14, 36-41",
+          "redemptiveFocus": "Pentecost Outpouring & 3,000 Saved",
+          "kidsLine": "Repent and be baptized in the name of Jesus Christ for forgiveness!",
+          "podcast": "44:02"
+        },
+        {
+          "week": 44,
+          "date": "2027-11-03",
+          "day": "Wed",
+          "passage": "Acts 2:42-47",
+          "redemptiveFocus": "The Fellowship of the First Jerusalem Church",
+          "kidsLine": "They devoted themselves to the apostles' teaching, fellowship, and prayers.",
+          "podcast": "44:03"
+        },
+        {
+          "week": 44,
+          "date": "2027-11-04",
+          "day": "Thu",
+          "passage": "Acts 3:1-16",
+          "redemptiveFocus": "Healing Lame Man at Temple Gate & Peter's Sermon",
+          "kidsLine": "In the name of Jesus Christ of Nazareth, rise up and walk!",
+          "podcast": "44:04"
+        },
+        {
+          "week": 44,
+          "date": "2027-11-05",
+          "day": "Fri",
+          "passage": "Acts 4:1-12",
+          "redemptiveFocus": "No Other Name Under Heaven Given Among Men",
+          "kidsLine": "There is salvation in no one else, for there is no other name under heaven!",
+          "podcast": "44:05"
+        },
+        {
+          "week": 44,
+          "date": "2027-11-06",
+          "day": "Sat",
+          "passage": "Psalm 67:1-7",
+          "redemptiveFocus": "Saturday Praise: Let the Nations Be Glad & Sing for Joy!",
+          "kidsLine": "May God be gracious to us so His way may be known on all earth!",
+          "podcast": "44:06"
+        }
+      ]
+    },
+    {
+      "week": 45,
+      "title": "Gospel Spreads to Gentiles & Paul's Conversion",
+      "books": "Acts & Psalms",
+      "startDate": "2027-11-08",
+      "endDate": "2027-11-13",
+      "podcasts": "45:01-06",
+      "days": [
+        {
+          "week": 45,
+          "date": "2027-11-08",
+          "day": "Mon",
+          "passage": "Acts 7:51-60; 8:1-4",
+          "redemptiveFocus": "Martyrdom of Stephen & Church Scattered",
+          "kidsLine": "Stephen saw Jesus standing at God's right hand and prayed for enemies.",
+          "podcast": "45:01"
+        },
+        {
+          "week": 45,
+          "date": "2027-11-09",
+          "day": "Tue",
+          "passage": "Acts 9:1-19",
+          "redemptiveFocus": "Conversion of Saul on Damascus Road",
+          "kidsLine": "Jesus changed Saul the enemy into Paul the apostle of grace!",
+          "podcast": "45:02"
+        },
+        {
+          "week": 45,
+          "date": "2027-11-10",
+          "day": "Wed",
+          "passage": "Acts 10:34-48",
+          "redemptiveFocus": "Cornelius House: Gospel to Gentiles Confirmed",
+          "kidsLine": "God shows no partiality; everyone who believes in Jesus receives forgiveness.",
+          "podcast": "45:03"
+        },
+        {
+          "week": 45,
+          "date": "2027-11-11",
+          "day": "Thu",
+          "passage": "Acts 13:13-23, 38-39",
+          "redemptiveFocus": "Paul Preaches Redemptive History in Antioch",
+          "kidsLine": "Through Jesus, forgiveness of sins is proclaimed to you!",
+          "podcast": "45:04"
+        },
+        {
+          "week": 45,
+          "date": "2027-11-12",
+          "day": "Fri",
+          "passage": "Acts 15:1-11",
+          "redemptiveFocus": "The Jerusalem Council: Saved by Grace Alone",
+          "kidsLine": "We believe that we will be saved through the grace of the Lord Jesus!",
+          "podcast": "45:05"
+        },
+        {
+          "week": 45,
+          "date": "2027-11-13",
+          "day": "Sat",
+          "passage": "Psalm 117:1-2",
+          "redemptiveFocus": "Saturday Praise: Praise the Lord, All Nations!",
+          "kidsLine": "Praise the Lord, all nations, for His merciful kindness is great toward us!",
+          "podcast": "45:06"
+        }
+      ]
+    },
+    {
+      "week": 46,
+      "title": "Galatians: Justification by Faith Alone",
+      "books": "Galatians & Psalms",
+      "startDate": "2027-11-15",
+      "endDate": "2027-11-20",
+      "podcasts": "46:01-06",
+      "days": [
+        {
+          "week": 46,
+          "date": "2027-11-15",
+          "day": "Mon",
+          "passage": "Galatians 1:1-10; 2:15-21",
+          "redemptiveFocus": "No Other Gospel & Crucified with Christ",
+          "kidsLine": "A person is not justified by works of the law, but through faith in Jesus.",
+          "podcast": "46:01"
+        },
+        {
+          "week": 46,
+          "date": "2027-11-16",
+          "day": "Tue",
+          "passage": "Galatians 3:1-14",
+          "redemptiveFocus": "Abraham Believed & Was Counted Righteous",
+          "kidsLine": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+          "podcast": "46:02"
+        },
+        {
+          "week": 46,
+          "date": "2027-11-17",
+          "day": "Wed",
+          "passage": "Galatians 3:23-29",
+          "redemptiveFocus": "Offspring of Abraham & One in Christ",
+          "kidsLine": "If you are Christ's, then you are Abraham's offspring and heirs of promise!",
+          "podcast": "46:03"
+        },
+        {
+          "week": 46,
+          "date": "2027-11-18",
+          "day": "Thu",
+          "passage": "Galatians 4:1-7",
+          "redemptiveFocus": "Adoption as Sons: Crying Abba Father!",
+          "kidsLine": "God sent His Son so we might receive adoption as sons and daughters!",
+          "podcast": "46:04"
+        },
+        {
+          "week": 46,
+          "date": "2027-11-19",
+          "day": "Fri",
+          "passage": "Galatians 5:16-26",
+          "redemptiveFocus": "Fruit of the Spirit vs Works of Flesh",
+          "kidsLine": "The fruit of the Spirit is love, joy, peace, patience, kindness, and goodness!",
+          "podcast": "46:05"
+        },
+        {
+          "week": 46,
+          "date": "2027-11-20",
+          "day": "Sat",
+          "passage": "Psalm 32:1-11",
+          "redemptiveFocus": "Saturday Praise: Blessed Is the One Whose Transgression Forgiven",
+          "kidsLine": "Blessed is the one whose sin the Lord does not count against him!",
+          "podcast": "46:06"
+        }
+      ]
+    },
+    {
+      "week": 47,
+      "title": "Romans: Guilt, Grace, & Union with Christ",
+      "books": "Romans & Psalms",
+      "startDate": "2027-11-22",
+      "endDate": "2027-11-27",
+      "podcasts": "47:01-06",
+      "days": [
+        {
+          "week": 47,
+          "date": "2027-11-22",
+          "day": "Mon",
+          "passage": "Romans 1:16-25; 3:21-26",
+          "redemptiveFocus": "Righteousness Revealed & Justified Freely",
+          "kidsLine": "The gospel is the power of God for salvation; all have sinned and need grace!",
+          "podcast": "47:01"
+        },
+        {
+          "week": 47,
+          "date": "2027-11-23",
+          "day": "Tue",
+          "passage": "Romans 4:1-8, 20-25",
+          "redemptiveFocus": "Abraham's Faith & Christ Raised for Justification",
+          "kidsLine": "Faith is counted as righteousness to all who trust in Jesus!",
+          "podcast": "47:02"
+        },
+        {
+          "week": 47,
+          "date": "2027-11-24",
+          "day": "Wed",
+          "passage": "Romans 5:1-11",
+          "redemptiveFocus": "Peace with God & Love Poured into Hearts",
+          "kidsLine": "Since we are justified by faith, we have peace with God through Christ.",
+          "podcast": "47:03"
+        },
+        {
+          "week": 47,
+          "date": "2027-11-25",
+          "day": "Thu",
+          "passage": "Romans 5:12-21",
+          "redemptiveFocus": "Adam vs Christ: One Trespass vs One Righteous Act",
+          "kidsLine": "As in Adam all died, so in Christ shall many be made righteous!",
+          "podcast": "47:04"
+        },
+        {
+          "week": 47,
+          "date": "2027-11-26",
+          "day": "Fri",
+          "passage": "Romans 6:1-14",
+          "redemptiveFocus": "Dead to Sin & Alive to God in Union with Christ",
+          "kidsLine": "We were buried with Him in baptism so we might walk in newness of life!",
+          "podcast": "47:05"
+        },
+        {
+          "week": 47,
+          "date": "2027-11-27",
+          "day": "Sat",
+          "passage": "Psalm 103:15-22",
+          "redemptiveFocus": "Saturday Praise: As Far as East Is from West",
+          "kidsLine": "He has removed our sins as far as east is from west!",
+          "podcast": "47:06"
+        }
+      ]
+    },
+    {
+      "week": 48,
+      "title": "Romans: Life in the Spirit & Sovereign Mercy",
+      "books": "Romans & Psalms",
+      "startDate": "2027-11-29",
+      "endDate": "2027-12-04",
+      "podcasts": "48:01-06",
+      "days": [
+        {
+          "week": 48,
+          "date": "2027-11-29",
+          "day": "Mon",
+          "passage": "Romans 8:1-11",
+          "redemptiveFocus": "No Condemnation for Those in Christ Jesus",
+          "kidsLine": "There is now no condemnation for those who are in Jesus!",
+          "podcast": "48:01"
+        },
+        {
+          "week": 48,
+          "date": "2027-11-30",
+          "day": "Tue",
+          "passage": "Romans 8:14-25",
+          "redemptiveFocus": "Spirit of Adoption & Creation Groaning for Glory",
+          "kidsLine": "The Spirit bears witness with our spirit that we are children of God.",
+          "podcast": "48:02"
+        },
+        {
+          "week": 48,
+          "date": "2027-12-01",
+          "day": "Wed",
+          "passage": "Romans 8:28-39",
+          "redemptiveFocus": "God Works All for Good & More Than Conquerors",
+          "kidsLine": "Nothing can ever separate us from the love of God in Christ Jesus!",
+          "podcast": "48:03"
+        },
+        {
+          "week": 48,
+          "date": "2027-12-02",
+          "day": "Thu",
+          "passage": "Romans 9:1-16; 11:33-36",
+          "redemptiveFocus": "Sovereign Election & Depth of God's Riches",
+          "kidsLine": "Oh the depth of the riches and wisdom of God; to Him be glory forever!",
+          "podcast": "48:04"
+        },
+        {
+          "week": 48,
+          "date": "2027-12-03",
+          "day": "Fri",
+          "passage": "Romans 12:1-8, 14-21",
+          "redemptiveFocus": "Living Sacrifices & Overcome Evil with Good",
+          "kidsLine": "Present your bodies as a living sacrifice, holy and acceptable to God.",
+          "podcast": "48:05"
+        },
+        {
+          "week": 48,
+          "date": "2027-12-04",
+          "day": "Sat",
+          "passage": "Psalm 100:1-5",
+          "redemptiveFocus": "Saturday Praise: Make a Joyful Noise to the Lord!",
+          "kidsLine": "Enter His gates with thanksgiving and His courts with praise!",
+          "podcast": "48:06"
+        }
+      ]
+    },
+    {
+      "week": 49,
+      "title": "Ephesians: Chosen in Christ & Church Unity",
+      "books": "Ephesians & Psalms",
+      "startDate": "2027-12-06",
+      "endDate": "2027-12-11",
+      "podcasts": "49:01-06",
+      "days": [
+        {
+          "week": 49,
+          "date": "2027-12-06",
+          "day": "Mon",
+          "passage": "Ephesians 1:1-14",
+          "redemptiveFocus": "Chosen Before Foundation of World & Sealed by Spirit",
+          "kidsLine": "God chose us in Christ before the world began to be holy and blameless!",
+          "podcast": "49:01"
+        },
+        {
+          "week": 49,
+          "date": "2027-12-07",
+          "day": "Tue",
+          "passage": "Ephesians 2:1-10",
+          "redemptiveFocus": "By Grace You Have Been Saved Through Faith",
+          "kidsLine": "By grace you are saved through faith; it is the gift of God, not works!",
+          "podcast": "49:02"
+        },
+        {
+          "week": 49,
+          "date": "2027-12-08",
+          "day": "Wed",
+          "passage": "Ephesians 2:11-22",
+          "redemptiveFocus": "One New Man in Christ & Household of God",
+          "kidsLine": "Christ broke down the dividing wall to make one unified family.",
+          "podcast": "49:03"
+        },
+        {
+          "week": 49,
+          "date": "2027-12-09",
+          "day": "Thu",
+          "passage": "Ephesians 4:1-16",
+          "redemptiveFocus": "Unity of Spirit & Growth in Christ our Head",
+          "kidsLine": "There is one Body, one Spirit, one Lord, one faith, one baptism.",
+          "podcast": "49:04"
+        },
+        {
+          "week": 49,
+          "date": "2027-12-10",
+          "day": "Fri",
+          "passage": "Ephesians 6:10-20",
+          "redemptiveFocus": "The Armor of God & Sword of the Spirit",
+          "kidsLine": "Put on the whole armor of God to stand strong against temptation!",
+          "podcast": "49:05"
+        },
+        {
+          "week": 49,
+          "date": "2027-12-11",
+          "day": "Sat",
+          "passage": "Psalm 84:1-12",
+          "redemptiveFocus": "Saturday Praise: How Lovely Is Your Dwelling Place!",
+          "kidsLine": "A day in your courts is better than a thousand elsewhere!",
+          "podcast": "49:06"
+        }
+      ]
+    },
+    {
+      "week": 50,
+      "title": "Hebrews: Christ Supreme & The Better Covenant",
+      "books": "Hebrews & Psalms",
+      "startDate": "2027-12-13",
+      "endDate": "2027-12-18",
+      "podcasts": "50:01-06",
+      "days": [
+        {
+          "week": 50,
+          "date": "2027-12-13",
+          "day": "Mon",
+          "passage": "Hebrews 1:1-12",
+          "redemptiveFocus": "God Spoke by His Son, Superior to Angels",
+          "kidsLine": "In these last days God has spoken to us by His Son!",
+          "podcast": "50:01"
+        },
+        {
+          "week": 50,
+          "date": "2027-12-14",
+          "day": "Tue",
+          "passage": "Hebrews 2:10-18",
+          "redemptiveFocus": "Founder of Salvation Made Perfect Through Suffering",
+          "kidsLine": "Jesus became a human brother to destroy the power of death.",
+          "podcast": "50:02"
+        },
+        {
+          "week": 50,
+          "date": "2027-12-15",
+          "day": "Wed",
+          "passage": "Hebrews 4:12-16",
+          "redemptiveFocus": "Great High Priest & Throne of Grace",
+          "kidsLine": "Let us draw near with confidence to the throne of grace for mercy!",
+          "podcast": "50:03"
+        },
+        {
+          "week": 50,
+          "date": "2027-12-16",
+          "day": "Thu",
+          "passage": "Hebrews 8:1-13",
+          "redemptiveFocus": "Mediator of a Better Covenant Built on Better Promises",
+          "kidsLine": "Jesus is the High Priest and Mediator of the New Covenant!",
+          "podcast": "50:04"
+        },
+        {
+          "week": 50,
+          "date": "2027-12-17",
+          "day": "Fri",
+          "passage": "Hebrews 11:1-10; 12:1-3",
+          "redemptiveFocus": "Hall of Faith & Looking to Jesus",
+          "kidsLine": "Faith is assurance of things hoped for; fix your eyes on King Jesus!",
+          "podcast": "50:05"
+        },
+        {
+          "week": 50,
+          "date": "2027-12-18",
+          "day": "Sat",
+          "passage": "Psalm 95:1-11",
+          "redemptiveFocus": "Saturday Praise: Oh Come Let Us Sing to the Lord!",
+          "kidsLine": "Oh come let us worship and bow down; let us kneel before the Lord!",
+          "podcast": "50:06"
+        }
+      ]
+    },
+    {
+      "week": 51,
+      "title": "1 Peter & 1 John: Living Hope & Walking in Light",
+      "books": "1 Peter, 1 John, & Psalms",
+      "startDate": "2027-12-20",
+      "endDate": "2027-12-25",
+      "podcasts": "51:01-06",
+      "days": [
+        {
+          "week": 51,
+          "date": "2027-12-20",
+          "day": "Mon",
+          "passage": "1 Peter 1:1-9, 18-21",
+          "redemptiveFocus": "Living Hope Through Resurrection & Precious Blood",
+          "kidsLine": "He caused us to be born again to a living hope through Christ!",
+          "podcast": "51:01"
+        },
+        {
+          "week": 51,
+          "date": "2027-12-21",
+          "day": "Tue",
+          "passage": "1 Peter 2:1-10",
+          "redemptiveFocus": "Living Stones & Chosen Race Royal Priesthood",
+          "kidsLine": "You are a chosen race, a royal priesthood, a holy nation!",
+          "podcast": "51:02"
+        },
+        {
+          "week": 51,
+          "date": "2027-12-22",
+          "day": "Wed",
+          "passage": "1 John 1:1-10; 2:1-2",
+          "redemptiveFocus": "God Is Light & Blood of Jesus Cleanses Us",
+          "kidsLine": "If we confess our sins, He is faithful and just to forgive us.",
+          "podcast": "51:03"
+        },
+        {
+          "week": 51,
+          "date": "2027-12-23",
+          "day": "Thu",
+          "passage": "1 John 3:1-3, 16-18",
+          "redemptiveFocus": "See What Kind of Love the Father Has Given Us",
+          "kidsLine": "See what kind of love the Father has given that we should be called children of God!",
+          "podcast": "51:04"
+        },
+        {
+          "week": 51,
+          "date": "2027-12-24",
+          "day": "Fri",
+          "passage": "1 John 4:7-21",
+          "redemptiveFocus": "God Is Love & We Love Because He First Loved Us",
+          "kidsLine": "We love because He first loved us and sent His Son as propitiation.",
+          "podcast": "51:05"
+        },
+        {
+          "week": 51,
+          "date": "2027-12-25",
+          "day": "Sat",
+          "passage": "Psalm 96:1-13",
+          "redemptiveFocus": "Saturday Praise: Sing to the Lord a New Song!",
+          "kidsLine": "Declare His glory among the nations and His marvelous works!",
+          "podcast": "51:06"
+        }
+      ]
+    },
+    {
+      "week": 52,
+      "title": "Revelation: King of Kings & New Creation",
+      "books": "Revelation & Psalms",
+      "startDate": "2027-12-27",
+      "endDate": "2028-01-01",
+      "podcasts": "52:01-06",
+      "days": [
+        {
+          "week": 52,
+          "date": "2027-12-27",
+          "day": "Mon",
+          "passage": "Revelation 1:1-8, 12-18",
+          "redemptiveFocus": "Vision of Risen Glorious Son of Man",
+          "kidsLine": "I am the Alpha and the Omega, the first and the last, who lives!",
+          "podcast": "52:01"
+        },
+        {
+          "week": 52,
+          "date": "2027-12-28",
+          "day": "Tue",
+          "passage": "Revelation 5:1-14",
+          "redemptiveFocus": "Worthy Is the Lion-Lamb Who Was Slain!",
+          "kidsLine": "Worthy is the Lamb who was slain to receive power, wealth, and praise!",
+          "podcast": "52:02"
+        },
+        {
+          "week": 52,
+          "date": "2027-12-29",
+          "day": "Wed",
+          "passage": "Revelation 7:9-17",
+          "redemptiveFocus": "A Multitude from Every Nation Before the Throne",
+          "kidsLine": "A great multitude from every tribe and tongue crying 'Salvation belongs to God!'",
+          "podcast": "52:03"
+        },
+        {
+          "week": 52,
+          "date": "2027-12-30",
+          "day": "Thu",
+          "passage": "Revelation 19:11-16; 20:11-15",
+          "redemptiveFocus": "King of Kings Rides Forth & Enemy Defeated",
+          "kidsLine": "He is clothed in a robe dipped in blood: King of Kings and Lord of Lords!",
+          "podcast": "52:04"
+        },
+        {
+          "week": 52,
+          "date": "2027-12-31",
+          "day": "Fri",
+          "passage": "Revelation 21:1-7; 22:1-5",
+          "redemptiveFocus": "New Jerusalem, God Dwells with Men, All Things New",
+          "kidsLine": "Behold, I am making all things new; God will wipe away every tear!",
+          "podcast": "52:05"
+        },
+        {
+          "week": 52,
+          "date": "2028-01-01",
+          "day": "Sat",
+          "passage": "Psalm 98:1-9",
+          "redemptiveFocus": "Saturday Praise: Joy to the World, The Lord Is Come!",
+          "kidsLine": "Sing to the Lord a new song, for He has done marvelous things!",
+          "podcast": "52:06"
+        }
+      ]
+    }
+  ],
+  "appendix": {
+    "memoryVerses": "Westminster Shorter Catechism Q&A 1-4 (God & Scripture), John 1:14, Genesis 3:15, Romans 8:28, and Psalm 103:1-5.",
+    "hymns": [
+      "A Mighty Fortress Is Our God",
+      "O God, Our Help in Ages Past",
+      "How Firm a Foundation",
+      "Crown Him with Many Crowns",
+      "The Church's One Foundation"
+    ],
+    "podcastAccess": "Search 'New City Church Family Worship Podcast' on Spotify, Apple Podcasts, or the church app for daily 5-10 minute companion episodes."
+  }
+}
